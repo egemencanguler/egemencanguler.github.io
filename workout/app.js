@@ -4,7 +4,9 @@
 /* Each day is one straight list: every set is its own card, in the order you do them.
    The app remembers only which day and card you are on, and the level you picked per move. */
 const STRENGTH_SETS = 2;   // strength moves: sets per exercise
-const REST = '45 s';       // rest after each strength set
+const REST = 45;           // seconds of rest after each strength set
+const READY = 5;           // seconds to get into position before a hold
+const SWITCH = 8;          // seconds to change sides
 
 /* ---------- storage ---------- */
 const KEY = 'workout.v3';
@@ -21,8 +23,10 @@ const ytId = url => { try { return new URL(url).searchParams.get('v'); } catch {
 const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const PLAY = '<svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>';
 const CLOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg>';
+const ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const SWAP = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg>';
 const REPEAT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/></svg>';
-const UNIT = { reps: 'reps', s: 'sec', min: 'min', breaths: 'breaths' };
+const UNIT = { reps: 'reps', steps: 'steps', s: 'sec', min: 'min', breaths: 'breaths' };
 
 let DAYS = [];
 const day = () => DAYS.find(d => d.key === S.day) || DAYS[0];
@@ -71,14 +75,90 @@ function videos(list, code) {
 function doseHTML(st) {
   const d = doseOf(st.c); if (!d) return '';
   const timed = d.unit === 's' || d.unit === 'min';
-  const n = String(d.n).replace('-', '–');
+  const n = String(d.n).replace('-', '–'), icon = `<span class="dose-ic">${timed ? CLOCK : REPEAT}</span>`;
+  const amount = d.parts
+    ? `<div class="parts ${d.alt ? 'alt' : ''}">${d.parts.map((p, i) => `<div class="part"><small>${esc(p.label)}</small>
+        <div class="amount"><b>${esc(n)}</b><span>${UNIT[d.unit]}</span></div></div>${i ? '' : `<span class="then">${d.alt ? SWAP : ARROW}</span>`}`).join('')}</div>
+       <p class="tip">${esc(d.tip)}</p>`
+    : `<div class="amount">${icon}<b>${esc(n)}</b><span>${UNIT[d.unit]}</span></div>`;
   return `<div class="dose ${timed ? 'timed' : 'reps'}">
-    <div class="amount"><span class="dose-ic">${timed ? CLOCK : REPEAT}</span><b>${esc(n)}</b><span>${UNIT[d.unit]}${d.side ? ' ' + esc(d.side) : ''}</span></div>
+    ${amount}
     ${st.of > 1 ? `<div class="setrow" aria-label="Set ${st.set} of ${st.of}">
       <span class="setlabel">Set ${st.set} of ${st.of}</span>
       <span class="dots">${Array.from({ length: st.of }, (_, k) => `<i class="${k + 1 < st.set ? 'past' : k + 1 === st.set ? 'now' : ''}"></i>`).join('')}</span></div>` : ''}
   </div>`;
 }
+
+/* ---------- timers ----------
+   S.t = { key, kind, from, held } : from = when it started, held = ms already run if paused.
+   What it shows is worked out from the clock, so it stays right if the phone sleeps. */
+const keyOf = st => `${day().key}|${st.c.id}|${st.set}`;
+function phasesOf(st, kind) {
+  if (kind === 'rest') return [{ label: 'Rest', s: REST }];
+  const d = doseOf(st.c);
+  if (!d || (d.unit !== 's' && d.unit !== 'min')) return null;
+  const s = d.unit === 'min' ? d.n * 60 : +d.n;
+  if (d.unit === 'min') return [{ label: st.c.title.replace(/:.*/, ''), s }];
+  const out = [{ label: 'Get ready', s: READY, soft: true }];
+  (d.parts || [{ label: 'Hold' }]).forEach((p, i) => {
+    if (i) out.push({ label: 'Switch: ' + p.label.toLowerCase(), s: SWITCH, soft: true });
+    out.push({ label: p.label, s });
+  });
+  return out;
+}
+const clock = s => s >= 60 ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` : String(s);
+const running = (st, kind) => S.t && S.t.key === keyOf(st) && S.t.kind === kind;
+const elapsed = () => S.t.held != null ? S.t.held : Date.now() - S.t.from;
+function phaseNow(ph) {
+  let ms = elapsed();
+  for (let i = 0; i < ph.length; i++) { if (ms < ph[i].s * 1000) return { i, left: Math.ceil(ph[i].s - ms / 1000), part: ms / (ph[i].s * 1000) }; ms -= ph[i].s * 1000; }
+  return null; // finished
+}
+function timerHTML(st, kind) {
+  const ph = phasesOf(st, kind); if (!ph) return '';
+  if (!running(st, kind)) {
+    const main = ph.filter(p => !p.soft), t = clock(main[0].s) + (main[0].s < 60 ? ' s' : '');
+    const label = kind === 'rest' ? `Start rest, ${t}` : main.length > 1 ? `Start timer, ${t} + ${t}` : `Start timer, ${t}`;
+    return `<button type="button" class="t-start ${kind}" data-tstart="${kind}">${CLOCK} ${label}</button>`;
+  }
+  return `<div class="timer" data-kind="${kind}">
+      <div class="t-label" aria-live="polite"></div><div class="t-num" role="timer"></div><div class="t-bar"><i></i></div>
+      <div class="t-btns"><button type="button" data-tpause></button><button type="button" data-tstart="${kind}">Restart</button></div></div>`;
+}
+
+let audio = null;
+function sound() { // phones only allow sound that a tap has unlocked
+  try { audio ||= new (window.AudioContext || window.webkitAudioContext)(); if (audio.state !== 'running') audio.resume(); } catch {}
+}
+function beep(freq, len) {
+  if (!audio || audio.state !== 'running') return;
+  const o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime;
+  o.frequency.value = freq; g.gain.setValueAtTime(.35, t); g.gain.exponentialRampToValueAtTime(.001, t + len);
+  o.connect(g).connect(audio.destination); o.start(t); o.stop(t + len);
+}
+const buzz = p => { try { navigator.vibrate && navigator.vibrate(p); } catch {} };
+
+let last = null; // what was last sounded: { i, left }
+function tick() {
+  if (!S.t) return;
+  const el = $('.timer'), art = el && el.closest('[data-i]'); if (!el) return;
+  const ph = phasesOf(steps(day())[+art.dataset.i], S.t.kind); if (!ph) return;
+  const now = phaseNow(ph), i = now ? now.i : ph.length, left = now ? now.left : 0;
+  const cur = now && ph[i];
+  el.classList.toggle('soft', !!(cur && cur.soft)); el.classList.toggle('over', !now);
+  const label = cur ? cur.label : S.t.kind === 'rest' ? 'Rest over' : 'Time is up';
+  if ($('.t-label', el).textContent !== label) $('.t-label', el).textContent = label;
+  $('.t-num', el).textContent = clock(left);
+  $('.t-bar i', el).style.width = (now ? now.part * 100 : 100) + '%';
+  const pb = $('[data-tpause]', el); pb.hidden = !now; pb.textContent = S.t.held != null ? 'Resume' : 'Pause';
+  if (last && S.t.held == null) {
+    if (i !== last.i) { const rest = cur && cur.soft; beep(now ? (rest ? 520 : 1040) : 1320, now ? .45 : .9); buzz(now ? 200 : [250, 120, 250]); }
+    else if (now && left !== last.left && left <= 3) beep(700, .12);
+  }
+  last = { i, left };
+}
+setInterval(tick, 200);
+const stopTimer = () => { S.t = null; last = null; };
 
 function cardBody(st) {
   const c = st.c, lv = c.levels ? lvOf(c) : 0, alt = altOf(c), on = useAlt(c);
@@ -96,12 +176,13 @@ function cardBody(st) {
         `<button type="button" role="tab" data-lv="${i + 1}" aria-selected="${lv === i + 1}">Level ${i + 1}</button>`).join('')}</div>` : ''}
       ${eqTabs}
       ${doseHTML(st)}
+      ${timerHTML(st, 'hold')}
       ${on ? `<p class="lvl">${inl(alt.text)}</p>`
         : `${c.levels ? `<p class="lvl">${inl(c.levels[lv - 1].text)}</p>` : ''}${c.detail ? `<p class="txt">${inl(c.detail)}</p>` : ''}`}
       ${!on && c.bullets && c.bullets.length ? `<ul>${c.bullets.map(b => `<li>${inl(b)}</li>`).join('')}</ul>` : ''}
       ${c.how && !on ? `<details><summary>How to do it</summary><p>${inl(c.how)}</p></details>` : ''}
       ${c.note ? `<p class="note">${inl(c.note)}</p>` : ''}
-      ${isStrength(c) ? `<p class="rest">Then rest ${REST}</p>` : ''}
+      ${isStrength(c) ? timerHTML(st, 'rest') : ''}
       <button type="button" class="done-btn" data-done>${CHECK} Done</button>
     </div>`;
 }
@@ -123,6 +204,7 @@ function render() {
     ${at >= list.length ? `<div class="finish"><div class="big">${CHECK}</div><h1>Workout done</h1>
        <button type="button" class="done-btn again" data-again>Start this day again</button></div>` : ''}`;
   renderDays();
+  tick();
 }
 const scrollToCurrent = smooth => { const el = $('.card.is-current') || $('.finish'); if (el) el.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' }); };
 
@@ -135,8 +217,8 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
   wake();
-  if (t.dataset.day) { if (t.dataset.day !== S.day) { S.day = t.dataset.day; S.at = 0; save(); } render(); scrollToCurrent(false); return; }
-  if ('again' in t.dataset) { S.at = 0; save(); render(); scrollTo(0, 0); return; }
+  if (t.dataset.day) { if (t.dataset.day !== S.day) { S.day = t.dataset.day; S.at = 0; stopTimer(); save(); } render(); scrollToCurrent(false); return; }
+  if ('again' in t.dataset) { S.at = 0; stopTimer(); save(); render(); scrollTo(0, 0); return; }
 
   const art = t.closest('[data-i]'); if (!art) return;
   const i = +art.dataset.i, list = steps(day()), st = list[i];
@@ -146,7 +228,20 @@ document.addEventListener('click', e => {
     m.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(m.dataset.yt)}?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Exercise video"></iframe>`;
     return;
   }
+  if (t.dataset.tstart) {
+    sound();
+    const top = art.getBoundingClientRect().top;
+    S.t = { key: keyOf(st), kind: t.dataset.tstart, from: Date.now(), held: null }; last = null; save(); render();
+    const el = $(`[data-i="${i}"]`); scrollBy(0, el.getBoundingClientRect().top - top);
+    return;
+  }
+  if ('tpause' in t.dataset) {
+    sound();
+    if (S.t.held != null) { S.t.from = Date.now() - S.t.held; S.t.held = null; } else S.t.held = Date.now() - S.t.from;
+    save(); tick(); return;
+  }
   if (t.dataset.lv || t.dataset.eq) {
+    stopTimer();
     // a level can change how many sets a move has, so redraw the day and stay on this card
     if (t.dataset.lv) S.levels[st.c.levelKey] = +t.dataset.lv;
     else S.noeq = t.dataset.eq === '1';
@@ -160,8 +255,8 @@ document.addEventListener('click', e => {
     if (el) scrollBy(0, el.getBoundingClientRect().top - top);
     return;
   }
-  if ('done' in t.dataset) { S.at = i + 1; save(); render(); scrollToCurrent(true); return; }
-  if ('back' in t.dataset) { S.at = i; save(); render(); scrollToCurrent(false); }
+  if ('done' in t.dataset) { S.at = i + 1; stopTimer(); save(); render(); scrollToCurrent(true); return; }
+  if ('back' in t.dataset) { S.at = i; stopTimer(); save(); render(); scrollToCurrent(false); }
 });
 
 fetch('data/days.json', { cache: 'no-cache' })

@@ -12,19 +12,23 @@
      "section": "Walk: 30 min",
      "title": "Walk: 30 min",
      "detail": "Brisk pace on the walking pad. You should still be able to talk in full sentences.",
-     "videos": [],
+     "videos": [
+      {
+       "label": "Walking on a treadmill",
+       "url": "https://www.youtube.com/watch?v=xBr64BIyr-M"
+      }
+     ],
      "dose": {
       "sets": 1,
       "n": "30",
-      "unit": "min",
-      "side": null
+      "unit": "min"
      }
     },
     {
      "id": "mon-1-0",
      "section": "Warm-up: 4 min",
      "title": "Cat-cow",
-     "detail": "Small range.",
+     "detail": "1 rep = round your back up, then let it sink down. Small range.",
      "videos": [
       {
        "label": "Cat-cow",
@@ -34,8 +38,7 @@
      "dose": {
       "sets": 1,
       "n": "6",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -52,8 +55,7 @@
      "dose": {
       "sets": 1,
       "n": "8",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -71,7 +73,16 @@
       "sets": 1,
       "n": "5",
       "unit": "reps",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left arm + right leg"
+       },
+       {
+        "label": "Right arm + left leg"
+       }
+      ],
+      "tip": "Switch sides every rep: one left, one right. 5 on each side, 10 reps in total.",
+      "alt": true
      }
     },
     {
@@ -88,8 +99,7 @@
      "dose": {
       "sets": 1,
       "n": "6",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -110,7 +120,12 @@
          "label": "Sit-to-stand",
          "url": "https://www.youtube.com/watch?v=qveKmiXEkIQ"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
+       }
       },
       {
        "text": "Goblet squat down to touch the chair, holding one 5 kg dumbbell at your chest.",
@@ -127,7 +142,17 @@
           "label": "Sit-to-stand",
           "url": "https://www.youtube.com/watch?v=qveKmiXEkIQ"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-12",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -145,7 +170,17 @@
           "label": "Bodyweight squat",
           "url": "https://www.youtube.com/watch?v=ZLJBfYF_oO0"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-12",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -168,18 +203,25 @@
          "sets": "S",
          "n": "5-8",
          "unit": "reps",
-         "side": "per leg"
+         "parts": [
+          {
+           "label": "Left leg"
+          },
+          {
+           "label": "Right leg"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The named leg does the standing up."
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       }
      ],
-     "sectionNote": "Do A1, rest 45 s, do A2, rest 45 s. Repeat until all sets are done. Then do the same with B1 and B2, then C.",
-     "dose": {
-      "sets": "S",
-      "n": "8-12",
-      "unit": "reps",
-      "side": null
-     }
+     "sectionNote": "Do A1, rest 45 s, do A2, rest 45 s. Repeat until all sets are done. Then do the same with B1 and B2, then C."
     },
     {
      "id": "mon-a2",
@@ -199,7 +241,21 @@
          "label": "Split squat",
          "url": "https://www.youtube.com/watch?v=SGHnCftrZkA"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left leg in front"
+         },
+         {
+          "label": "Right leg in front"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. The front leg does the work. Keep your feet where they are until you change legs."
+       }
       },
       {
        "text": "Full range, back knee almost touching the floor, bodyweight.",
@@ -208,7 +264,21 @@
          "label": "Split squat",
          "url": "https://www.youtube.com/watch?v=SGHnCftrZkA"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left leg in front"
+         },
+         {
+          "label": "Right leg in front"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. The front leg does the work. Keep your feet where they are until you change legs."
+       }
       },
       {
        "text": "Hold a dumbbell in each hand.",
@@ -225,7 +295,35 @@
           "label": "Split squat",
           "url": "https://www.youtube.com/watch?v=SGHnCftrZkA"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-12",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left leg in front"
+          },
+          {
+           "label": "Right leg in front"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The front leg does the work. Keep your feet where they are until you change legs."
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left leg in front"
+         },
+         {
+          "label": "Right leg in front"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. The front leg does the work. Keep your feet where they are until you change legs."
        }
       },
       {
@@ -243,16 +341,38 @@
           "label": "Bulgarian split squat",
           "url": "https://www.youtube.com/watch?v=fSyiHxm1Igw"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-12",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left leg in front"
+          },
+          {
+           "label": "Right leg in front"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The front leg does the work. Keep your feet where they are until you change legs."
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left leg in front"
+         },
+         {
+          "label": "Right leg in front"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. The front leg does the work. Keep your feet where they are until you change legs."
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "8-12",
-      "unit": "reps",
-      "side": "per leg"
-     }
+     ]
     },
     {
      "id": "mon-b1",
@@ -272,7 +392,12 @@
          "label": "Glute bridge",
          "url": "https://www.youtube.com/watch?v=PhTDzR0TpZs"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps"
+       }
       },
       {
        "text": "Dumbbell on your hips, 2-second hold at the top.",
@@ -294,8 +419,22 @@
          "sets": "S",
          "n": "8-12",
          "unit": "reps",
-         "side": "per side"
+         "parts": [
+          {
+           "label": "Lift left foot"
+          },
+          {
+           "label": "Lift right foot"
+          }
+         ],
+         "tip": "Switch sides every rep: one left, one right. 8–12 on each side, 16–24 reps in total.",
+         "alt": true
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps"
        }
       },
       {
@@ -305,7 +444,21 @@
          "label": "Single-leg bridge",
          "url": "https://www.youtube.com/watch?v=fUOB9VcyvYo"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left foot on floor"
+         },
+         {
+          "label": "Right foot on floor"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. The leg on the floor does the work."
+       }
       },
       {
        "text": "Hip thrust: upper back on the sofa edge, dumbbell on your hips.",
@@ -327,17 +480,24 @@
          "sets": "S",
          "n": "8-12",
          "unit": "reps",
-         "side": "per leg"
+         "parts": [
+          {
+           "label": "Left foot on floor"
+          },
+          {
+           "label": "Right foot on floor"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The leg on the floor does the work."
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps"
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "10-15",
-      "unit": "reps",
-      "side": null
-     }
+     ]
     },
     {
      "id": "mon-b2",
@@ -351,7 +511,7 @@
      "levelKey": "mon-b2",
      "levels": [
       {
-       "text": "Side-lying inner thigh lift, 10-15 per side. Top leg bent in front, lift the bottom leg.",
+       "text": "Side-lying inner thigh lift. Top leg bent in front of you, lift the bottom leg.",
        "videos": [
         {
          "label": "Side-lying inner thigh lift",
@@ -362,11 +522,19 @@
         "sets": "S",
         "n": "10-15",
         "unit": "reps",
-        "side": "per side"
+        "parts": [
+         {
+          "label": "Lift left leg"
+         },
+         {
+          "label": "Lift right leg"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Lie on your left side to lift the left (bottom) leg. Then roll over for the right."
        }
       },
       {
-       "text": "Same, 3-second hold at the top.",
+       "text": "Same, with a 3-second hold at the top of every rep.",
        "videos": [
         {
          "label": "Side-lying inner thigh lift",
@@ -377,7 +545,15 @@
         "sets": "S",
         "n": "10-15",
         "unit": "reps",
-        "side": "per side"
+        "parts": [
+         {
+          "label": "Lift left leg"
+         },
+         {
+          "label": "Lift right leg"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Lie on your left side to lift the left (bottom) leg. Then roll over for the right."
        }
       }
      ]
@@ -400,7 +576,22 @@
          "label": "Heel slides",
          "url": "https://www.youtube.com/watch?v=BL68tDXi430"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left heel"
+         },
+         {
+          "label": "Right heel"
+         }
+        ],
+        "tip": "Switch sides every rep: one left, one right. 6–10 on each side, 12–20 reps in total.",
+        "alt": true
+       }
       },
       {
        "text": "Knees bent at 90° in the air, tap one heel to the floor at a time.",
@@ -409,7 +600,22 @@
          "label": "Dead bug",
          "url": "https://www.youtube.com/watch?v=GbSC02oU3To"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left heel"
+         },
+         {
+          "label": "Right heel"
+         }
+        ],
+        "tip": "Switch sides every rep: one left, one right. 6–10 on each side, 12–20 reps in total.",
+        "alt": true
+       }
       },
       {
        "text": "Full dead bug: lower the opposite arm and leg together, straightening the leg.",
@@ -418,7 +624,22 @@
          "label": "Dead bug",
          "url": "https://www.youtube.com/watch?v=GbSC02oU3To"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm + right leg"
+         },
+         {
+          "label": "Right arm + left leg"
+         }
+        ],
+        "tip": "Switch sides every rep: one left, one right. 6–10 on each side, 12–20 reps in total.",
+        "alt": true
+       }
       },
       {
        "text": "Full dead bug holding a dumbbell above your chest with both hands.",
@@ -435,16 +656,40 @@
           "label": "Dead bug",
           "url": "https://www.youtube.com/watch?v=GbSC02oU3To"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "6-10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm + right leg"
+          },
+          {
+           "label": "Right arm + left leg"
+          }
+         ],
+         "tip": "Switch sides every rep: one left, one right. 6–10 on each side, 12–20 reps in total.",
+         "alt": true
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "6-10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm + right leg"
+         },
+         {
+          "label": "Right arm + left leg"
+         }
+        ],
+        "tip": "Switch sides every rep: one left, one right. 6–10 on each side, 12–20 reps in total.",
+        "alt": true
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "6-10",
-      "unit": "reps",
-      "side": "per side"
-     }
+     ]
     },
     {
      "id": "mon-calf",
@@ -465,8 +710,7 @@
      "dose": {
       "sets": 2,
       "n": "15-20",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -483,15 +727,14 @@
      "dose": {
       "sets": 2,
       "n": "30",
-      "unit": "s",
-      "side": null
+      "unit": "s"
      }
     },
     {
      "id": "mon-3-1",
      "section": "Cool-down: 3 min",
      "title": "Belly breathing",
-     "detail": "5 slow belly breaths. Let the pelvic floor soften on every inhale.",
+     "detail": "Let the pelvic floor soften on every inhale.",
      "videos": [
       {
        "label": "Belly breathing for pelvic floor relaxation",
@@ -501,8 +744,7 @@
      "dose": {
       "sets": 1,
       "n": "5",
-      "unit": "breaths",
-      "side": null
+      "unit": "breaths"
      }
     }
    ]
@@ -519,12 +761,16 @@
      "section": "Walk: 30 min",
      "title": "Walk: 30 min",
      "detail": "Brisk pace on the walking pad, still able to talk.",
-     "videos": [],
+     "videos": [
+      {
+       "label": "Walking on a treadmill",
+       "url": "https://www.youtube.com/watch?v=xBr64BIyr-M"
+      }
+     ],
      "dose": {
       "sets": 1,
       "n": "30",
-      "unit": "min",
-      "side": null
+      "unit": "min"
      }
     },
     {
@@ -542,14 +788,22 @@
       "sets": 1,
       "n": "10",
       "unit": "reps",
-      "side": "each way"
+      "parts": [
+       {
+        "label": "Forwards"
+       },
+       {
+        "label": "Backwards"
+       }
+      ],
+      "tip": "Finish one direction, then do the other. Both arms circle together."
      }
     },
     {
      "id": "tue-1-1",
      "section": "Warm-up: 4 min",
      "title": "Cat-cow",
-     "detail": "",
+     "detail": "1 rep = round your back up, then let it sink down.",
      "videos": [
       {
        "label": "Cat-cow",
@@ -559,8 +813,7 @@
      "dose": {
       "sets": 1,
       "n": "6",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -577,15 +830,14 @@
      "dose": {
       "sets": 1,
       "n": "8",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
      "id": "tue-1-3",
      "section": "Warm-up: 4 min",
      "title": "Band pull-apart",
-     "detail": "Or 10 shoulder-blade squeezes with no band.",
+     "detail": "Arms straight at chest height, pull the band apart, squeeze your shoulder blades.",
      "videos": [
       {
        "label": "Band pull-apart",
@@ -599,8 +851,7 @@
      "dose": {
       "sets": 1,
       "n": "10",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      },
      "noeq": {
       "text": "Shoulder-blade squeezes, 2-second hold each.",
@@ -609,14 +860,19 @@
         "label": "Shoulder-blade squeezes",
         "url": "https://www.youtube.com/watch?v=5Q0YUGWykkU"
        }
-      ]
+      ],
+      "dose": {
+       "sets": 1,
+       "n": "10",
+       "unit": "reps"
+      }
      }
     },
     {
      "id": "tue-1-4",
      "section": "Warm-up: 4 min",
      "title": "Wrist flexor stretch",
-     "detail": "Gentle wrist flexor stretch per arm: arm straight, palm up, other hand eases the fingers down.",
+     "detail": "Arm straight, palm up. The other hand eases the fingers down, gently.",
      "videos": [
       {
        "label": "Wrist flexor stretch",
@@ -627,7 +883,15 @@
       "sets": 1,
       "n": "30",
       "unit": "s",
-      "side": "per arm"
+      "parts": [
+       {
+        "label": "Left arm"
+       },
+       {
+        "label": "Right arm"
+       }
+      ],
+      "tip": "Finish the first side, then do the other."
      }
     },
     {
@@ -645,7 +909,15 @@
       "sets": 2,
       "n": "30",
       "unit": "s",
-      "side": "per arm"
+      "parts": [
+       {
+        "label": "Left arm"
+       },
+       {
+        "label": "Right arm"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set."
      },
      "noeq": {
       "text": "Use a full 1.5 L water bottle instead of the dumbbell. Same movement.",
@@ -654,7 +926,21 @@
         "label": "Isometric hold",
         "url": "https://www.youtube.com/watch?v=jSX3SJwFv20"
        }
-      ]
+      ],
+      "dose": {
+       "sets": 2,
+       "n": "30",
+       "unit": "s",
+       "parts": [
+        {
+         "label": "Left arm"
+        },
+        {
+         "label": "Right arm"
+        }
+       ],
+       "tip": "Finish the first side, then do the other. Both together are 1 set."
+      }
      }
     },
     {
@@ -675,7 +961,12 @@
          "label": "Incline push-up",
          "url": "https://www.youtube.com/watch?v=76TQU7iZlsI"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-12",
+        "unit": "reps"
+       }
       },
       {
        "text": "Hands on the seat of a sturdy chair or the sofa arm.",
@@ -684,7 +975,12 @@
          "label": "Incline push-up",
          "url": "https://www.youtube.com/watch?v=76TQU7iZlsI"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-12",
+        "unit": "reps"
+       }
       },
       {
        "text": "Full push-up on the floor.",
@@ -693,7 +989,12 @@
          "label": "Push-up",
          "url": "https://www.youtube.com/watch?v=WDIpL0pjun0"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-12",
+        "unit": "reps"
+       }
       },
       {
        "text": "Feet on a chair, or take 3 seconds to lower.",
@@ -702,16 +1003,15 @@
          "label": "Push-up",
          "url": "https://www.youtube.com/watch?v=WDIpL0pjun0"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-12",
+        "unit": "reps"
+       }
       }
      ],
-     "sectionNote": "Do A1, rest 45 s, do A2, rest 45 s. Repeat until all sets are done. Then B1 and B2, then the elbow block.",
-     "dose": {
-      "sets": "S",
-      "n": "6-12",
-      "unit": "reps",
-      "side": null
-     }
+     "sectionNote": "Do A1, rest 45 s, do A2, rest 45 s. Repeat until all sets are done. Then B1 and B2, then the elbow block."
     },
     {
      "id": "tue-a2",
@@ -743,9 +1043,22 @@
         "dose": {
          "sets": "S",
          "n": "8-12",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       },
       {
@@ -767,9 +1080,22 @@
         "dose": {
          "sets": "S",
          "n": "8-12",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       },
       {
@@ -791,9 +1117,22 @@
         "dose": {
          "sets": "S",
          "n": "6-10",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       },
       {
@@ -815,18 +1154,25 @@
         "dose": {
          "sets": "S",
          "n": "6-10",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "8-12",
-      "unit": "reps",
-      "side": "per arm"
-     }
+     ]
     },
     {
      "id": "tue-b1",
@@ -854,7 +1200,17 @@
           "label": "Knee push-up",
           "url": "https://www.youtube.com/watch?v=6DFAEphpiE0"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-12",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -872,7 +1228,17 @@
           "label": "Knee push-up",
           "url": "https://www.youtube.com/watch?v=6DFAEphpiE0"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-12",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -890,7 +1256,17 @@
           "label": "Close-grip push-up",
           "url": "https://www.youtube.com/watch?v=zGEkpb42jhU"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-12",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -908,16 +1284,29 @@
           "label": "Close-grip push-up",
           "url": "https://www.youtube.com/watch?v=zGEkpb42jhU"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-12",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "8-12",
-      "unit": "reps",
-      "side": null
-     }
+     ]
     },
     {
      "id": "tue-b2",
@@ -945,7 +1334,17 @@
           "label": "Shoulder-blade squeezes",
           "url": "https://www.youtube.com/watch?v=5Q0YUGWykkU"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "12-20",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "12-20",
+        "unit": "reps"
        }
       },
       {
@@ -963,7 +1362,17 @@
           "label": "Prone T raise",
           "url": "https://www.youtube.com/watch?v=H2sZuPQOoUM"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "12-20",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "12-20",
+        "unit": "reps"
        }
       },
       {
@@ -985,9 +1394,22 @@
         "dose": {
          "sets": "S",
          "n": "6-10",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Lie on your right side to lift with the left arm. Then roll over."
        }
       },
       {
@@ -1009,18 +1431,25 @@
         "dose": {
          "sets": "S",
          "n": "6-8",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Lie on your right side to lift with the left arm. Then roll over."
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "12-20",
-      "unit": "reps",
-      "side": null
-     }
+     ]
     },
     {
      "id": "tue-pullover",
@@ -1052,9 +1481,13 @@
         "dose": {
          "sets": "S",
          "n": "10-12",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -1076,9 +1509,13 @@
         "dose": {
          "sets": "S",
          "n": "10-12",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -1100,9 +1537,13 @@
         "dose": {
          "sets": "S",
          "n": "8-10",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -1124,32 +1565,30 @@
         "dose": {
          "sets": "S",
          "n": "6-8",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "8-12",
-      "unit": "reps",
-      "side": null
-     }
+     ]
     },
     {
      "id": "tue-c",
      "section": "Strength: 23 min",
      "code": "D",
-     "title": "Golfer's elbow block",
+     "title": "Golfer's elbow hold and curl",
      "detail": "Rest your forearm on your thigh, palm facing up, wrist just past your knee.",
      "bullets": [],
      "how": null,
-     "note": "Up to 3/10 elbow pain during this is fine if it settles by the next day. Work both arms; start with the good one.",
+     "note": "Up to 3/10 elbow pain during this is fine if it settles by the next day.",
      "levelKey": "tue-c",
      "levels": [
       {
-       "text": "Isometric hold. Hold the dumbbell with your wrist level, don't move. 5 × 30-45 s, 1 min rest. Use a water bottle if 5 kg is too heavy.",
+       "text": "Hold the dumbbell with your wrist level and don't move. Use a water bottle if 5 kg is too heavy.",
        "videos": [
         {
          "label": "Isometric hold",
@@ -1158,114 +1597,375 @@
        ],
        "dose": {
         "sets": 5,
-        "n": "30-45",
+        "n": "40",
         "unit": "s",
-        "side": "per arm"
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        },
        "noeq": {
-        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Same movement.",
+        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Hold it with your wrist level and don't move.",
         "videos": [
          {
           "label": "Isometric hold",
           "url": "https://www.youtube.com/watch?v=jSX3SJwFv20"
          }
-        ]
+        ],
+        "dose": {
+         "sets": 5,
+         "n": "40",
+         "unit": "s",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
        }
       },
       {
-       "text": "Slow lowering (eccentric). Use your other hand to lift the weight up, then lower it slowly over 4 seconds using the sore arm. 3 × 15. Then slow forearm rotations, 2 × 10 each way.",
+       "text": "Your free hand lifts the weight up. Then the working arm lowers it slowly over 4 seconds.",
        "videos": [
         {
          "label": "Slow lowering wrist curl",
          "url": "https://www.youtube.com/watch?v=cGThxYunuFI"
-        },
-        {
-         "label": "Forearm rotations",
-         "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
         }
        ],
        "dose": {
         "sets": 3,
         "n": "15",
         "unit": "reps",
-        "side": "per arm"
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        },
        "noeq": {
-        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Same movement.",
+        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Your free hand lifts the weight up. Then the working arm lowers it slowly over 4 seconds.",
         "videos": [
          {
           "label": "Slow lowering wrist curl",
           "url": "https://www.youtube.com/watch?v=cGThxYunuFI"
-         },
-         {
-          "label": "Forearm rotations",
-          "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
          }
-        ]
+        ],
+        "dose": {
+         "sets": 3,
+         "n": "15",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
        }
       },
       {
-       "text": "Full wrist curl, up and down, 3-second lowering. 3 × 15. Then forearm rotations, 2 × 10 each way.",
+       "text": "Full wrist curl, up and down, 3 seconds to lower.",
        "videos": [
         {
          "label": "Wrist curl",
          "url": "https://www.youtube.com/watch?v=Q7dTbE4kRUY"
-        },
-        {
-         "label": "Forearm rotations",
-         "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
         }
        ],
        "dose": {
         "sets": 3,
         "n": "15",
         "unit": "reps",
-        "side": "per arm"
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        },
        "noeq": {
-        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Same movement.",
+        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Full wrist curl, up and down, 3 seconds to lower.",
         "videos": [
          {
           "label": "Wrist curl",
           "url": "https://www.youtube.com/watch?v=Q7dTbE4kRUY"
-         },
-         {
-          "label": "Forearm rotations",
-          "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
          }
-        ]
+        ],
+        "dose": {
+         "sets": 3,
+         "n": "15",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
        }
       },
       {
-       "text": "Full wrist curl, heavier or slower, 3 × 15. Then forearm rotations holding the dumbbell further toward one end, 2 × 10 each way.",
+       "text": "Full wrist curl, heavier or slower.",
        "videos": [
         {
          "label": "Wrist curl",
          "url": "https://www.youtube.com/watch?v=Q7dTbE4kRUY"
-        },
-        {
-         "label": "Forearm rotations",
-         "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
         }
        ],
        "dose": {
         "sets": 3,
         "n": "15",
         "unit": "reps",
-        "side": "per arm"
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        },
        "noeq": {
-        "text": "Full wrist curl with a full bottle, 3 × 15. Then forearm rotations holding a hammer, or a bottle by one end, 2 × 10 each way.",
+        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Full wrist curl, heavier or slower.",
         "videos": [
          {
           "label": "Wrist curl",
           "url": "https://www.youtube.com/watch?v=Q7dTbE4kRUY"
+         }
+        ],
+        "dose": {
+         "sets": 3,
+         "n": "15",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "tue-c-rot",
+     "section": "Strength: 23 min",
+     "code": "E",
+     "title": "Forearm rotations",
+     "detail": "Forearm on your thigh, elbow bent. Slowly turn your palm up, then down.",
+     "bullets": [],
+     "how": null,
+     "note": "Up to 3/10 elbow pain during this is fine if it settles by the next day.",
+     "levelKey": "tue-c",
+     "levels": [
+      {
+       "text": "Hold the dumbbell in the middle.",
+       "videos": [
+        {
+         "label": "Isometric hold",
+         "url": "https://www.youtube.com/watch?v=jSX3SJwFv20"
+        }
+       ],
+       "dose": {
+        "sets": 0,
+        "n": "10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
          },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
+       },
+       "noeq": {
+        "text": "Hold a hammer, or a full bottle by one end.",
+        "videos": [
+         {
+          "label": "Isometric hold",
+          "url": "https://www.youtube.com/watch?v=jSX3SJwFv20"
+         }
+        ],
+        "dose": {
+         "sets": 0,
+         "n": "10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
+       }
+      },
+      {
+       "text": "Hold the dumbbell in the middle.",
+       "videos": [
+        {
+         "label": "Forearm rotations",
+         "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
+        }
+       ],
+       "dose": {
+        "sets": 2,
+        "n": "10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
+       },
+       "noeq": {
+        "text": "Hold a hammer, or a full bottle by one end.",
+        "videos": [
          {
           "label": "Forearm rotations",
           "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
          }
-        ]
+        ],
+        "dose": {
+         "sets": 2,
+         "n": "10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
+       }
+      },
+      {
+       "text": "Hold the dumbbell in the middle.",
+       "videos": [
+        {
+         "label": "Forearm rotations",
+         "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
+        }
+       ],
+       "dose": {
+        "sets": 2,
+        "n": "10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
+       },
+       "noeq": {
+        "text": "Hold a hammer, or a full bottle by one end.",
+        "videos": [
+         {
+          "label": "Forearm rotations",
+          "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
+         }
+        ],
+        "dose": {
+         "sets": 2,
+         "n": "10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
+       }
+      },
+      {
+       "text": "Hold the dumbbell further toward one end: it is harder.",
+       "videos": [
+        {
+         "label": "Forearm rotations",
+         "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
+        }
+       ],
+       "dose": {
+        "sets": 2,
+        "n": "10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
+       },
+       "noeq": {
+        "text": "Hold a hammer, or a full bottle by one end.",
+        "videos": [
+         {
+          "label": "Forearm rotations",
+          "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
+         }
+        ],
+        "dose": {
+         "sets": 2,
+         "n": "10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
        }
       }
      ]
@@ -1284,15 +1984,14 @@
      "dose": {
       "sets": 2,
       "n": "30",
-      "unit": "s",
-      "side": null
+      "unit": "s"
      }
     },
     {
      "id": "tue-3-1",
      "section": "Cool-down: 3 min",
      "title": "Belly breathing",
-     "detail": "5 slow belly breaths. Let the pelvic floor soften on every inhale.",
+     "detail": "Let the pelvic floor soften on every inhale.",
      "videos": [
       {
        "label": "Belly breathing for pelvic floor relaxation",
@@ -1302,8 +2001,7 @@
      "dose": {
       "sets": 1,
       "n": "5",
-      "unit": "breaths",
-      "side": null
+      "unit": "breaths"
      }
     }
    ]
@@ -1320,12 +2018,16 @@
      "section": "Walk: 30 min",
      "title": "Walk: 30 min",
      "detail": "Easy pace, slower than on lifting days. If swimming feels good, you can swim instead.",
-     "videos": [],
+     "videos": [
+      {
+       "label": "Walking on a treadmill",
+       "url": "https://www.youtube.com/watch?v=xBr64BIyr-M"
+      }
+     ],
      "dose": {
       "sets": 1,
       "n": "30",
-      "unit": "min",
-      "side": null
+      "unit": "min"
      }
     },
     {
@@ -1342,8 +2044,7 @@
      "dose": {
       "sets": 1,
       "n": "5",
-      "unit": "min",
-      "side": null
+      "unit": "min"
      }
     },
     {
@@ -1359,9 +2060,8 @@
      ],
      "dose": {
       "sets": 2,
-      "n": "30-45",
-      "unit": "s",
-      "side": null
+      "n": "45",
+      "unit": "s"
      }
     },
     {
@@ -1378,15 +2078,14 @@
      "dose": {
       "sets": 2,
       "n": "30",
-      "unit": "s",
-      "side": null
+      "unit": "s"
      }
     },
     {
      "id": "wed-2-0",
      "section": "Mobility: 15 min",
      "title": "Cat-cow",
-     "detail": "Small range.",
+     "detail": "1 rep = round your back up, then let it sink down. Small range.",
      "videos": [
       {
        "label": "Cat-cow",
@@ -1397,8 +2096,7 @@
      "dose": {
       "sets": 1,
       "n": "8",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -1415,8 +2113,7 @@
      "dose": {
       "sets": 2,
       "n": "30",
-      "unit": "s",
-      "side": null
+      "unit": "s"
      }
     },
     {
@@ -1434,14 +2131,22 @@
       "sets": 2,
       "n": "30",
       "unit": "s",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left knee down"
+       },
+       {
+        "label": "Right knee down"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set. You feel the stretch at the front of the hip on the side of the knee that is down."
      }
     },
     {
      "id": "wed-2-3",
      "section": "Mobility: 15 min",
      "title": "Figure-4 glute stretch, lying on your back",
-     "detail": "",
+     "detail": "Lie on your back. Cross one ankle over the other knee and pull that thigh toward you.",
      "videos": [
       {
        "label": "Figure-4 stretch",
@@ -1452,7 +2157,15 @@
       "sets": 2,
       "n": "30",
       "unit": "s",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left ankle on knee"
+       },
+       {
+        "label": "Right ankle on knee"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set. Left: left ankle on the right knee. Right: right ankle on the left knee."
      }
     },
     {
@@ -1463,34 +2176,55 @@
      "videos": [
       {
        "label": "Hamstring stretch",
-       "url": "https://www.youtube.com/watch?v=ZZxJt8X5g1E"
+       "url": "https://www.youtube.com/watch?v=Il1L75v6gq0"
       }
      ],
      "dose": {
       "sets": 2,
       "n": "30",
       "unit": "s",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left leg up"
+       },
+       {
+        "label": "Right leg up"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set."
      }
     },
     {
      "id": "wed-2-5",
      "section": "Mobility: 15 min",
-     "title": "Side leg stretch",
-     "detail": "The one that helped you before.",
-     "videos": [],
+     "title": "Outer leg stretch with a towel",
+     "detail": "Lie on your back, a towel or band around one foot, that leg straight up. Let it drift a little across your body until you feel a gentle stretch on the outside of the thigh. Both hips stay on the floor.",
+     "videos": [
+      {
+       "label": "Outer leg stretch with a strap",
+       "url": "https://www.youtube.com/watch?v=lsvCMffkmKM"
+      }
+     ],
      "dose": {
       "sets": 2,
       "n": "30",
       "unit": "s",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left leg up"
+       },
+       {
+        "label": "Right leg up"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set."
      }
     },
     {
      "id": "wed-2-6",
      "section": "Mobility: 15 min",
      "title": "Lying knee rocks",
-     "detail": "On your back, knees bent, let both knees sway a little to one side, then the other. 5 per side. Start small and let the range grow as it feels comfortable.",
+     "detail": "On your back, knees bent and together. Let both knees sway to one side, back to the middle, then to the other. Start small and let the range grow as it feels comfortable.",
      "videos": [
       {
        "label": "Lying knee rocks",
@@ -1501,14 +2235,23 @@
       "sets": 1,
       "n": "5",
       "unit": "reps",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Knees to the left"
+       },
+       {
+        "label": "Knees to the right"
+       }
+      ],
+      "tip": "Switch sides every rep: one left, one right. 5 on each side, 10 reps in total.",
+      "alt": true
      }
     },
     {
      "id": "wed-2-7",
      "section": "Mobility: 15 min",
      "title": "Thoracic opener",
-     "detail": "Lie on your side, knees bent, arms forward. Open the top arm like a book toward the floor behind you. 5 per side, small range.",
+     "detail": "Lie on your side, knees bent, arms forward. Open the top arm like a book toward the floor behind you, then close it. Small range.",
      "videos": [
       {
        "label": "Thoracic open book",
@@ -1519,7 +2262,15 @@
       "sets": 1,
       "n": "5",
       "unit": "reps",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left arm opens"
+       },
+       {
+        "label": "Right arm opens"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Lie on your right side to open the left (top) arm. Then roll over."
      }
     },
     {
@@ -1536,15 +2287,14 @@
      "dose": {
       "sets": 1,
       "n": "8-10",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
      "id": "wed-3-0",
      "section": "Elbow: 5 min",
      "title": "Wrist flexor stretch",
-     "detail": "",
+     "detail": "Arm straight, palm up. The other hand eases the fingers down, gently.",
      "videos": [
       {
        "label": "Wrist flexor stretch",
@@ -1555,14 +2305,22 @@
       "sets": 3,
       "n": "30",
       "unit": "s",
-      "side": "per arm"
+      "parts": [
+       {
+        "label": "Left arm"
+       },
+       {
+        "label": "Right arm"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set."
      }
     },
     {
      "id": "wed-3-1",
      "section": "Elbow: 5 min",
      "title": "Isometric hold",
-     "detail": "Isometric hold (Level 1 from Tuesday): Light weight only today.",
+     "detail": "Wrist level, palm up, forearm on your thigh. Light weight only today.",
      "videos": [
       {
        "label": "Isometric hold",
@@ -1573,7 +2331,15 @@
       "sets": 5,
       "n": "30",
       "unit": "s",
-      "side": null
+      "parts": [
+       {
+        "label": "Left arm"
+       },
+       {
+        "label": "Right arm"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set."
      },
      "noeq": {
       "text": "Use a full 1.5 L water bottle instead of the dumbbell. Same movement.",
@@ -1582,7 +2348,21 @@
         "label": "Isometric hold",
         "url": "https://www.youtube.com/watch?v=jSX3SJwFv20"
        }
-      ]
+      ],
+      "dose": {
+       "sets": 5,
+       "n": "30",
+       "unit": "s",
+       "parts": [
+        {
+         "label": "Left arm"
+        },
+        {
+         "label": "Right arm"
+        }
+       ],
+       "tip": "Finish the first side, then do the other. Both together are 1 set."
+      }
      }
     }
    ]
@@ -1599,19 +2379,23 @@
      "section": "Walk: 30 min",
      "title": "Walk: 30 min",
      "detail": "Brisk pace on the walking pad, still able to talk.",
-     "videos": [],
+     "videos": [
+      {
+       "label": "Walking on a treadmill",
+       "url": "https://www.youtube.com/watch?v=xBr64BIyr-M"
+      }
+     ],
      "dose": {
       "sets": 1,
       "n": "30",
-      "unit": "min",
-      "side": null
+      "unit": "min"
      }
     },
     {
      "id": "thu-1-0",
      "section": "Warm-up: 4 min",
      "title": "Cat-cow",
-     "detail": "Small range.",
+     "detail": "1 rep = round your back up, then let it sink down. Small range.",
      "videos": [
       {
        "label": "Cat-cow",
@@ -1621,8 +2405,7 @@
      "dose": {
       "sets": 1,
       "n": "6",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -1639,8 +2422,7 @@
      "dose": {
       "sets": 1,
       "n": "8",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -1657,8 +2439,7 @@
      "dose": {
       "sets": 1,
       "n": "8",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -1676,7 +2457,16 @@
       "sets": 1,
       "n": "5",
       "unit": "reps",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left arm + right leg"
+       },
+       {
+        "label": "Right arm + left leg"
+       }
+      ],
+      "tip": "Switch sides every rep: one left, one right. 5 on each side, 10 reps in total.",
+      "alt": true
      }
     },
     {
@@ -1697,7 +2487,12 @@
          "label": "Hip hinge wall drill",
          "url": "https://www.youtube.com/watch?v=seMtcXDB3uQ"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
+       }
       },
       {
        "text": "A 5 kg dumbbell in each hand. Lower to just below your knees.",
@@ -1719,8 +2514,21 @@
          "sets": "S",
          "n": "8-10",
          "unit": "reps",
-         "side": "per leg"
+         "parts": [
+          {
+           "label": "Left leg"
+          },
+          {
+           "label": "Right leg"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The named leg is the one you stand on."
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -1743,12 +2551,25 @@
          "sets": "S",
          "n": "8-10",
          "unit": "reps",
-         "side": "per leg"
+         "parts": [
+          {
+           "label": "Left leg"
+          },
+          {
+           "label": "Right leg"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The named leg is the one you stand on."
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
-       "text": "Staggered stance: most of the weight on the front leg, back toes only for balance. Do both sides.",
+       "text": "Staggered stance: most of the weight on the front leg, back toes only for balance.",
        "videos": [
         {
          "label": "Staggered RDL",
@@ -1767,18 +2588,34 @@
          "sets": "S",
          "n": "8-10",
          "unit": "reps",
-         "side": "per leg"
+         "parts": [
+          {
+           "label": "Left leg"
+          },
+          {
+           "label": "Right leg"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The named leg is the one you stand on."
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left leg in front"
+         },
+         {
+          "label": "Right leg in front"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. The front leg does the work."
        }
       }
      ],
-     "sectionNote": "Do A1, rest 45 s, do A2, rest 45 s. Repeat until all sets are done. Then B1 and B2, then C.",
-     "dose": {
-      "sets": "S",
-      "n": "8-12",
-      "unit": "reps",
-      "side": null
-     }
+     "sectionNote": "Do A1, rest 45 s, do A2, rest 45 s. Repeat until all sets are done. Then B1 and B2, then C."
     },
     {
      "id": "thu-a2",
@@ -1798,7 +2635,21 @@
          "label": "Dumbbell step-up",
          "url": "https://www.youtube.com/watch?v=DxUNi119Qzs"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left foot on step"
+         },
+         {
+          "label": "Right foot on step"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Step up and down with the same leg until you change."
+       }
       },
       {
        "text": "Higher step (about 30 cm), no support.",
@@ -1807,7 +2658,21 @@
          "label": "Dumbbell step-up",
          "url": "https://www.youtube.com/watch?v=DxUNi119Qzs"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left foot on step"
+         },
+         {
+          "label": "Right foot on step"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Step up and down with the same leg until you change."
+       }
       },
       {
        "text": "Holding a dumbbell in each hand.",
@@ -1824,7 +2689,35 @@
           "label": "Dumbbell step-up",
           "url": "https://www.youtube.com/watch?v=DxUNi119Qzs"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-12",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left foot on step"
+          },
+          {
+           "label": "Right foot on step"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. Step up and down with the same leg until you change."
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left foot on step"
+         },
+         {
+          "label": "Right foot on step"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Step up and down with the same leg until you change."
        }
       },
       {
@@ -1842,16 +2735,38 @@
           "label": "Dumbbell step-up",
           "url": "https://www.youtube.com/watch?v=DxUNi119Qzs"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-12",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left foot on step"
+          },
+          {
+           "label": "Right foot on step"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. Step up and down with the same leg until you change."
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left foot on step"
+         },
+         {
+          "label": "Right foot on step"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Step up and down with the same leg until you change."
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "8-12",
-      "unit": "reps",
-      "side": "per leg"
-     }
+     ]
     },
     {
      "id": "thu-b1",
@@ -1865,7 +2780,7 @@
      "levelKey": "thu-b1",
      "levels": [
       {
-       "text": "Standing wall side plank: forearm on the wall, feet out, lean in. 15-20 s.",
+       "text": "Standing wall side plank: forearm on the wall, feet out, lean in and hold still.",
        "videos": [
         {
          "label": "Wall side plank",
@@ -1874,13 +2789,21 @@
        ],
        "dose": {
         "sets": "S",
-        "n": "15-20",
+        "n": "20",
         "unit": "s",
-        "side": "per side"
+        "parts": [
+         {
+          "label": "Lean on left arm"
+         },
+         {
+          "label": "Lean on right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       },
       {
-       "text": "On the floor, on your forearm and knees. 15-30 s.",
+       "text": "On the floor, on your forearm and knees. Hold still.",
        "videos": [
         {
          "label": "Side plank levels",
@@ -1889,13 +2812,21 @@
        ],
        "dose": {
         "sets": "S",
-        "n": "15-30",
+        "n": "20",
         "unit": "s",
-        "side": "per side"
+        "parts": [
+         {
+          "label": "Lean on left arm"
+         },
+         {
+          "label": "Lean on right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       },
       {
-       "text": "On your forearm and feet. 20-30 s.",
+       "text": "On the floor, on your forearm and feet. Hold still.",
        "videos": [
         {
          "label": "Side plank levels",
@@ -1904,13 +2835,21 @@
        ],
        "dose": {
         "sets": "S",
-        "n": "20-30",
+        "n": "25",
         "unit": "s",
-        "side": "per side"
+        "parts": [
+         {
+          "label": "Lean on left arm"
+         },
+         {
+          "label": "Lean on right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       },
       {
-       "text": "30-45 s, or lift the top leg.",
+       "text": "On your forearm and feet, longer hold. Lift the top leg if that gets easy.",
        "videos": [
         {
          "label": "Side plank levels",
@@ -1919,9 +2858,17 @@
        ],
        "dose": {
         "sets": "S",
-        "n": "30-45",
+        "n": "35",
         "unit": "s",
-        "side": "per side"
+        "parts": [
+         {
+          "label": "Lean on left arm"
+         },
+         {
+          "label": "Lean on right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       }
      ]
@@ -1944,7 +2891,22 @@
          "label": "Bird dog",
          "url": "https://www.youtube.com/watch?v=xEDnlOxeJH4"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-8",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left foot"
+         },
+         {
+          "label": "Right foot"
+         }
+        ],
+        "tip": "Switch sides every rep: one left, one right. 6–8 on each side, 12–16 reps in total.",
+        "alt": true
+       }
       },
       {
        "text": "Classic bird dog: reach the opposite arm and leg out. Hold 5 s.",
@@ -1953,7 +2915,22 @@
          "label": "Bird dog",
          "url": "https://www.youtube.com/watch?v=xEDnlOxeJH4"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-8",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm + right leg"
+         },
+         {
+          "label": "Right arm + left leg"
+         }
+        ],
+        "tip": "Switch sides every rep: one left, one right. 6–8 on each side, 12–16 reps in total.",
+        "alt": true
+       }
       },
       {
        "text": "Hold 8 s, moving very slowly.",
@@ -1962,7 +2939,22 @@
          "label": "Bird dog",
          "url": "https://www.youtube.com/watch?v=xEDnlOxeJH4"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-8",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm + right leg"
+         },
+         {
+          "label": "Right arm + left leg"
+         }
+        ],
+        "tip": "Switch sides every rep: one left, one right. 6–8 on each side, 12–16 reps in total.",
+        "alt": true
+       }
       },
       {
        "text": "With a light loop band around your feet or a light weight in your hand.",
@@ -1979,16 +2971,39 @@
           "label": "Bird dog crunch",
           "url": "https://www.youtube.com/watch?v=1Jpm9Mw9EkY"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "6-8",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm + right leg"
+          },
+          {
+           "label": "Right arm + left leg"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. Keep the same arm and leg going until you change."
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "6-8",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm + right leg"
+         },
+         {
+          "label": "Right arm + left leg"
+         }
+        ],
+        "tip": "Switch sides every rep: one left, one right. 6–8 on each side, 12–16 reps in total.",
+        "alt": true
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "6-8",
-      "unit": "reps",
-      "side": "per side"
-     }
+     ]
     },
     {
      "id": "thu-c",
@@ -2008,16 +3023,44 @@
          "label": "Side-lying leg raise",
          "url": "https://www.youtube.com/watch?v=-rDiQXjeXO0"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "12-15",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Lift left leg"
+         },
+         {
+          "label": "Lift right leg"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Lie on your right side to lift the left (top) leg. Then roll over."
+       }
       },
       {
-       "text": "3-second hold at the top.",
+       "text": "Side-lying leg raise with a 3-second hold at the top of every rep.",
        "videos": [
         {
          "label": "Side-lying leg raise",
          "url": "https://www.youtube.com/watch?v=-rDiQXjeXO0"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "12-15",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Lift left leg"
+         },
+         {
+          "label": "Lift right leg"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Lie on your right side to lift the left (top) leg. Then roll over."
+       }
       },
       {
        "text": "Loop band around your ankles.",
@@ -2034,11 +3077,39 @@
           "label": "Side-lying leg raise",
           "url": "https://www.youtube.com/watch?v=-rDiQXjeXO0"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "12-15",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Lift left leg"
+          },
+          {
+           "label": "Lift right leg"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. Lie on your right side to lift the left (top) leg. Then roll over."
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "12-15",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Lift left leg"
+         },
+         {
+          "label": "Lift right leg"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Lie on your right side to lift the left (top) leg. Then roll over."
        }
       },
       {
-       "text": "Lateral band walk: band around your knees, 10-15 steps each way.",
+       "text": "Lateral band walk: band around your knees, small steps sideways.",
        "videos": [
         {
          "label": "Lateral band walk",
@@ -2057,17 +3128,33 @@
          "sets": "S",
          "n": "10-12",
          "unit": "reps",
-         "side": "per side"
+         "parts": [
+          {
+           "label": "Lean on left arm"
+          },
+          {
+           "label": "Lean on right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The top knee opens."
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "steps",
+        "parts": [
+         {
+          "label": "Steps to the left"
+         },
+         {
+          "label": "Steps to the right"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "12-15",
-      "unit": "reps",
-      "side": "per side"
-     }
+     ]
     },
     {
      "id": "thu-hamcurl",
@@ -2091,8 +3178,7 @@
        "dose": {
         "sets": "S",
         "n": "8-12",
-        "unit": "reps",
-        "side": null
+        "unit": "reps"
        }
       },
       {
@@ -2106,8 +3192,7 @@
        "dose": {
         "sets": "S",
         "n": "8-12",
-        "unit": "reps",
-        "side": null
+        "unit": "reps"
        }
       },
       {
@@ -2121,8 +3206,7 @@
        "dose": {
         "sets": "S",
         "n": "8-12",
-        "unit": "reps",
-        "side": null
+        "unit": "reps"
        }
       },
       {
@@ -2137,7 +3221,15 @@
         "sets": "S",
         "n": "6-10",
         "unit": "reps",
-        "side": "per leg"
+        "parts": [
+         {
+          "label": "Left heel on towel"
+         },
+         {
+          "label": "Right heel on towel"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. The other leg stays in the air."
        }
       }
      ]
@@ -2161,26 +3253,33 @@
      "dose": {
       "sets": 2,
       "n": "15-20",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
      "id": "thu-3-0",
      "section": "Cool-down: 3 min",
      "title": "Hamstring stretch",
-     "detail": "",
+     "detail": "Lie on your back, a towel around one foot, raise the straight leg until you feel a gentle stretch.",
      "videos": [
       {
        "label": "Hamstring stretch",
-       "url": "https://www.youtube.com/watch?v=ZZxJt8X5g1E"
+       "url": "https://www.youtube.com/watch?v=Il1L75v6gq0"
       }
      ],
      "dose": {
       "sets": 1,
       "n": "30",
       "unit": "s",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left leg up"
+       },
+       {
+        "label": "Right leg up"
+       }
+      ],
+      "tip": "Finish the first side, then do the other."
      }
     },
     {
@@ -2201,8 +3300,7 @@
      "dose": {
       "sets": 1,
       "n": "5",
-      "unit": "breaths",
-      "side": null
+      "unit": "breaths"
      }
     }
    ]
@@ -2219,12 +3317,16 @@
      "section": "Walk: 30 min",
      "title": "Walk: 30 min",
      "detail": "Brisk pace on the walking pad, still able to talk.",
-     "videos": [],
+     "videos": [
+      {
+       "label": "Walking on a treadmill",
+       "url": "https://www.youtube.com/watch?v=xBr64BIyr-M"
+      }
+     ],
      "dose": {
       "sets": 1,
       "n": "30",
-      "unit": "min",
-      "side": null
+      "unit": "min"
      }
     },
     {
@@ -2242,14 +3344,22 @@
       "sets": 1,
       "n": "10",
       "unit": "reps",
-      "side": "each way"
+      "parts": [
+       {
+        "label": "Forwards"
+       },
+       {
+        "label": "Backwards"
+       }
+      ],
+      "tip": "Finish one direction, then do the other. Both arms circle together."
      }
     },
     {
      "id": "fri-1-1",
      "section": "Warm-up: 4 min",
      "title": "Cat-cow",
-     "detail": "",
+     "detail": "1 rep = round your back up, then let it sink down.",
      "videos": [
       {
        "label": "Cat-cow",
@@ -2259,8 +3369,7 @@
      "dose": {
       "sets": 1,
       "n": "6",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -2277,15 +3386,14 @@
      "dose": {
       "sets": 1,
       "n": "8",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
      "id": "fri-1-3",
      "section": "Warm-up: 4 min",
      "title": "Band pull-apart",
-     "detail": "Or 10 shoulder-blade squeezes.",
+     "detail": "Arms straight at chest height, pull the band apart, squeeze your shoulder blades.",
      "videos": [
       {
        "label": "Band pull-apart",
@@ -2299,8 +3407,7 @@
      "dose": {
       "sets": 1,
       "n": "10",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      },
      "noeq": {
       "text": "Shoulder-blade squeezes, 2-second hold each.",
@@ -2309,14 +3416,19 @@
         "label": "Shoulder-blade squeezes",
         "url": "https://www.youtube.com/watch?v=5Q0YUGWykkU"
        }
-      ]
+      ],
+      "dose": {
+       "sets": 1,
+       "n": "10",
+       "unit": "reps"
+      }
      }
     },
     {
      "id": "fri-1-4",
      "section": "Warm-up: 4 min",
      "title": "Wrist flexor stretch",
-     "detail": "Wrist flexor stretch per arm.",
+     "detail": "Arm straight, palm up. The other hand eases the fingers down, gently.",
      "videos": [
       {
        "label": "Wrist flexor stretch",
@@ -2327,7 +3439,15 @@
       "sets": 1,
       "n": "30",
       "unit": "s",
-      "side": "per arm"
+      "parts": [
+       {
+        "label": "Left arm"
+       },
+       {
+        "label": "Right arm"
+       }
+      ],
+      "tip": "Finish the first side, then do the other."
      }
     },
     {
@@ -2345,7 +3465,15 @@
       "sets": 2,
       "n": "30",
       "unit": "s",
-      "side": "per arm"
+      "parts": [
+       {
+        "label": "Left arm"
+       },
+       {
+        "label": "Right arm"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set."
      },
      "noeq": {
       "text": "Use a full 1.5 L water bottle instead of the dumbbell. Same movement.",
@@ -2354,7 +3482,21 @@
         "label": "Isometric hold",
         "url": "https://www.youtube.com/watch?v=jSX3SJwFv20"
        }
-      ]
+      ],
+      "dose": {
+       "sets": 2,
+       "n": "30",
+       "unit": "s",
+       "parts": [
+        {
+         "label": "Left arm"
+        },
+        {
+         "label": "Right arm"
+        }
+       ],
+       "tip": "Finish the first side, then do the other. Both together are 1 set."
+      }
      }
     },
     {
@@ -2387,9 +3529,22 @@
         "dose": {
          "sets": "S",
          "n": "6-10",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       },
       {
@@ -2411,9 +3566,22 @@
         "dose": {
          "sets": "S",
          "n": "6-10",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Left arm: left knee on the floor. Right arm: right knee on the floor."
        }
       },
       {
@@ -2435,9 +3603,22 @@
         "dose": {
          "sets": "S",
          "n": "6-10",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Left arm: left knee on the floor. Right arm: right knee on the floor."
        }
       },
       {
@@ -2459,19 +3640,26 @@
         "dose": {
          "sets": "S",
          "n": "5-8",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       }
      ],
-     "sectionNote": "Do A1, rest 45 s, do A2, rest 45 s. Repeat until all sets are done. Then B1 and B2, then the elbow block.",
-     "dose": {
-      "sets": "S",
-      "n": "8-12",
-      "unit": "reps",
-      "side": "per arm"
-     }
+     "sectionNote": "Do A1, rest 45 s, do A2, rest 45 s. Repeat until all sets are done. Then B1 and B2, then the elbow block."
     },
     {
      "id": "fri-a2",
@@ -2493,7 +3681,15 @@
       "sets": "S",
       "n": "6-10",
       "unit": "reps",
-      "side": "per arm"
+      "parts": [
+       {
+        "label": "Left arm"
+       },
+       {
+        "label": "Right arm"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set."
      },
      "noeq": {
       "text": "Table row: lie under a sturdy table, hold the edge, pull your chest up to it. As many clean reps as you can, up to 10.",
@@ -2506,8 +3702,7 @@
       "dose": {
        "sets": "S",
        "n": "6-10",
-       "unit": "reps",
-       "side": null
+       "unit": "reps"
       }
      }
     },
@@ -2523,13 +3718,28 @@
      "levelKey": "fri-b1",
      "levels": [
       {
-       "text": "Dead bug Level 2 from Monday (no band yet).",
+       "text": "Lie on your back, knees bent at 90° in the air. Tap one heel to the floor, bring it back, then the other.",
        "videos": [
         {
          "label": "Dead bug",
          "url": "https://www.youtube.com/watch?v=GbSC02oU3To"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "8-10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left heel"
+         },
+         {
+          "label": "Right heel"
+         }
+        ],
+        "tip": "Switch sides every rep: one left, one right. 8–10 on each side, 16–20 reps in total.",
+        "alt": true
+       }
       },
       {
        "text": "Band anchored in a door at chest height, standing side-on. Press your hands straight out and back. The band tries to twist you: don't let it.",
@@ -2551,8 +3761,31 @@
          "sets": "S",
          "n": "8-10",
          "unit": "reps",
-         "side": "per side"
+         "parts": [
+          {
+           "label": "Left hand taps"
+          },
+          {
+           "label": "Right hand taps"
+          }
+         ],
+         "tip": "Switch sides every rep: one left, one right. 8–10 on each side, 16–20 reps in total.",
+         "alt": true
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left side to door"
+         },
+         {
+          "label": "Right side to door"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Both hands hold the band. Turn around to change sides."
        }
       },
       {
@@ -2575,8 +3808,31 @@
          "sets": "S",
          "n": "8-10",
          "unit": "reps",
-         "side": "per side"
+         "parts": [
+          {
+           "label": "Left hand taps"
+          },
+          {
+           "label": "Right hand taps"
+          }
+         ],
+         "tip": "Switch sides every rep: one left, one right. 8–10 on each side, 16–20 reps in total.",
+         "alt": true
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left side to door"
+         },
+         {
+          "label": "Right side to door"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Both hands hold the band. Turn around to change sides."
        }
       },
       {
@@ -2599,143 +3855,320 @@
          "sets": "S",
          "n": "8-10",
          "unit": "reps",
-         "side": "per side"
+         "parts": [
+          {
+           "label": "Left hand taps"
+          },
+          {
+           "label": "Right hand taps"
+          }
+         ],
+         "tip": "Switch sides every rep: one left, one right. 8–10 on each side, 16–20 reps in total.",
+         "alt": true
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left side to door"
+         },
+         {
+          "label": "Right side to door"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. Both hands hold the band. Turn around to change sides."
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "8-10",
-      "unit": "reps",
-      "side": "per side"
-     }
+     ]
     },
     {
      "id": "fri-b2",
      "section": "Strength: 23 min",
      "code": "B2",
-     "title": "Arms: hammer curl + triceps extension",
-     "detail": "Do the curl, then the triceps extension straight after, then rest.",
-     "bullets": [
-      "**Hammer curl:** dumbbells at your sides, palms facing each other, curl up, 3 seconds down. This grip is easier on golfer's elbow than a palms-up curl.",
-      "**Lying triceps extension:** lie on the floor, one dumbbell held with both hands above your chest. Bend the elbows to lower it beside your head, then straighten."
-     ],
+     "title": "Hammer curl",
+     "detail": "Dumbbells at your sides, palms facing each other. Curl both arms up together, 3 seconds down.",
+     "bullets": [],
      "how": null,
-     "note": "If the curl hurts your elbow, skip it and do one extra set of the elbow block.",
+     "note": "If the curl hurts your elbow, skip it.",
      "levelKey": "fri-b2",
      "levels": [
       {
-       "text": "5 kg",
+       "text": "5 kg.",
        "videos": [
         {
          "label": "Hammer curl",
          "url": "https://www.youtube.com/watch?v=zC3nLlEvin4"
-        },
-        {
-         "label": "Lying triceps extension",
-         "url": "https://www.youtube.com/watch?v=2XDPNh7a8p8"
         }
        ],
        "noeq": {
-        "text": "Towel curl: hold a towel with both hands. One arm curls up while the other pulls down against it; switch arms. Then close-grip push-ups from your knees.",
+        "text": "Towel curl: hold a towel with both hands. One arm curls up while the other pulls down against it.",
         "videos": [
          {
           "label": "Towel curl",
           "url": "https://www.youtube.com/watch?v=p8z4fhUWhP4"
-         },
-         {
-          "label": "Close-grip knee push-up",
-          "url": "https://www.youtube.com/watch?v=5afQUU8VllM"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm curls"
+          },
+          {
+           "label": "Right arm curls"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The other arm pulls the towel down against it."
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps"
        }
       },
       {
-       "text": "5 kg with slower lowering",
+       "text": "5 kg, slower: 4 seconds down.",
        "videos": [
         {
          "label": "Hammer curl",
          "url": "https://www.youtube.com/watch?v=zC3nLlEvin4"
-        },
-        {
-         "label": "Lying triceps extension",
-         "url": "https://www.youtube.com/watch?v=2XDPNh7a8p8"
         }
        ],
        "noeq": {
-        "text": "Towel curl, 3 seconds up, resist harder. Then close-grip push-ups from your knees.",
+        "text": "Towel curl, 3 seconds up, resist harder.",
         "videos": [
          {
           "label": "Towel curl",
           "url": "https://www.youtube.com/watch?v=p8z4fhUWhP4"
-         },
-         {
-          "label": "Close-grip knee push-up",
-          "url": "https://www.youtube.com/watch?v=5afQUU8VllM"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm curls"
+          },
+          {
+           "label": "Right arm curls"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The other arm pulls the towel down against it."
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps"
        }
       },
       {
-       "text": "8-10 kg",
+       "text": "8-10 kg.",
        "videos": [
         {
          "label": "Hammer curl",
          "url": "https://www.youtube.com/watch?v=zC3nLlEvin4"
-        },
-        {
-         "label": "Lying triceps extension",
-         "url": "https://www.youtube.com/watch?v=2XDPNh7a8p8"
         }
        ],
        "noeq": {
-        "text": "Towel curl, resist hard all the way. Then close-grip push-ups.",
+        "text": "Towel curl, resist hard all the way.",
         "videos": [
          {
           "label": "Towel curl",
           "url": "https://www.youtube.com/watch?v=p8z4fhUWhP4"
-         },
-         {
-          "label": "Close-grip push-up",
-          "url": "https://www.youtube.com/watch?v=zGEkpb42jhU"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm curls"
+          },
+          {
+           "label": "Right arm curls"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The other arm pulls the towel down against it."
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps"
        }
       },
       {
-       "text": "12 kg and up",
+       "text": "12 kg and up.",
        "videos": [
         {
          "label": "Hammer curl",
          "url": "https://www.youtube.com/watch?v=zC3nLlEvin4"
-        },
-        {
-         "label": "Lying triceps extension",
-         "url": "https://www.youtube.com/watch?v=2XDPNh7a8p8"
         }
        ],
        "noeq": {
-        "text": "Towel curl with a 3-second hold at the top. Then close-grip push-ups, 3 seconds down.",
+        "text": "Towel curl with a 3-second hold at the top.",
         "videos": [
          {
           "label": "Towel curl",
           "url": "https://www.youtube.com/watch?v=p8z4fhUWhP4"
-         },
-         {
-          "label": "Close-grip push-up",
-          "url": "https://www.youtube.com/watch?v=zGEkpb42jhU"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm curls"
+          },
+          {
+           "label": "Right arm curls"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The other arm pulls the towel down against it."
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps"
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "10-15",
-      "unit": "reps",
-      "side": "each move"
-     }
+     ]
+    },
+    {
+     "id": "fri-b3",
+     "section": "Strength: 23 min",
+     "code": "B3",
+     "title": "Lying triceps extension",
+     "detail": "Lie on the floor, one dumbbell held with both hands above your chest. Bend the elbows to lower it beside your head, then straighten.",
+     "bullets": [],
+     "how": null,
+     "note": null,
+     "levelKey": "fri-b3",
+     "levels": [
+      {
+       "text": "5 kg.",
+       "videos": [
+        {
+         "label": "Lying triceps extension",
+         "url": "https://www.youtube.com/watch?v=2XDPNh7a8p8"
+        }
+       ],
+       "noeq": {
+        "text": "Close-grip push-ups from your knees.",
+        "videos": [
+         {
+          "label": "Close-grip knee push-up",
+          "url": "https://www.youtube.com/watch?v=5afQUU8VllM"
+         }
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "10-15",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps"
+       }
+      },
+      {
+       "text": "5 kg, slower: 4 seconds down.",
+       "videos": [
+        {
+         "label": "Lying triceps extension",
+         "url": "https://www.youtube.com/watch?v=2XDPNh7a8p8"
+        }
+       ],
+       "noeq": {
+        "text": "Close-grip push-ups from your knees, 3 seconds down.",
+        "videos": [
+         {
+          "label": "Close-grip knee push-up",
+          "url": "https://www.youtube.com/watch?v=5afQUU8VllM"
+         }
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "10-15",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps"
+       }
+      },
+      {
+       "text": "8-10 kg.",
+       "videos": [
+        {
+         "label": "Lying triceps extension",
+         "url": "https://www.youtube.com/watch?v=2XDPNh7a8p8"
+        }
+       ],
+       "noeq": {
+        "text": "Close-grip push-ups.",
+        "videos": [
+         {
+          "label": "Close-grip push-up",
+          "url": "https://www.youtube.com/watch?v=zGEkpb42jhU"
+         }
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "10-15",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps"
+       }
+      },
+      {
+       "text": "12 kg and up.",
+       "videos": [
+        {
+         "label": "Lying triceps extension",
+         "url": "https://www.youtube.com/watch?v=2XDPNh7a8p8"
+        }
+       ],
+       "noeq": {
+        "text": "Close-grip push-ups, 3 seconds down.",
+        "videos": [
+         {
+          "label": "Close-grip push-up",
+          "url": "https://www.youtube.com/watch?v=zGEkpb42jhU"
+         }
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "10-15",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "10-15",
+        "unit": "reps"
+       }
+      }
+     ]
     },
     {
      "id": "fri-pullover",
@@ -2767,9 +4200,13 @@
         "dose": {
          "sets": "S",
          "n": "10-12",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -2791,9 +4228,13 @@
         "dose": {
          "sets": "S",
          "n": "10-12",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -2815,9 +4256,13 @@
         "dose": {
          "sets": "S",
          "n": "8-10",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -2839,18 +4284,16 @@
         "dose": {
          "sets": "S",
          "n": "6-8",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "8-12",
-      "unit": "reps",
-      "side": null
-     }
+     ]
     },
     {
      "id": "fri-lateral",
@@ -2882,9 +4325,13 @@
         "dose": {
          "sets": "S",
          "n": "12-20",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "12-15",
+        "unit": "reps"
        }
       },
       {
@@ -2906,9 +4353,13 @@
         "dose": {
          "sets": "S",
          "n": "12-20",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "12-15",
+        "unit": "reps"
        }
       },
       {
@@ -2930,9 +4381,13 @@
         "dose": {
          "sets": "S",
          "n": "12-20",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "12-15",
+        "unit": "reps"
        }
       },
       {
@@ -2954,32 +4409,30 @@
         "dose": {
          "sets": "S",
          "n": "12-15",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "12-15",
+        "unit": "reps"
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "12-15",
-      "unit": "reps",
-      "side": null
-     }
+     ]
     },
     {
      "id": "fri-c",
      "section": "Strength: 23 min",
      "code": "D",
-     "title": "Golfer's elbow block",
-     "detail": "Same as Tuesday. Use your current level:",
+     "title": "Golfer's elbow hold and curl",
+     "detail": "Rest your forearm on your thigh, palm facing up, wrist just past your knee.",
      "bullets": [],
      "how": null,
-     "note": null,
+     "note": "Up to 3/10 elbow pain during this is fine if it settles by the next day.",
      "levelKey": "tue-c",
      "levels": [
       {
-       "text": "Isometric hold, wrist level, 5 × 30-45 s.",
+       "text": "Hold the dumbbell with your wrist level and don't move. Use a water bottle if 5 kg is too heavy.",
        "videos": [
         {
          "label": "Isometric hold",
@@ -2988,114 +4441,375 @@
        ],
        "dose": {
         "sets": 5,
-        "n": "30-45",
+        "n": "40",
         "unit": "s",
-        "side": "per arm"
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        },
        "noeq": {
-        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Same movement.",
+        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Hold it with your wrist level and don't move.",
         "videos": [
          {
           "label": "Isometric hold",
           "url": "https://www.youtube.com/watch?v=jSX3SJwFv20"
          }
-        ]
+        ],
+        "dose": {
+         "sets": 5,
+         "n": "40",
+         "unit": "s",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
        }
       },
       {
-       "text": "Slow lowering, 4 s down, other hand lifts it up. 3 × 15. Then slow forearm rotations, 2 × 10 each way.",
+       "text": "Your free hand lifts the weight up. Then the working arm lowers it slowly over 4 seconds.",
        "videos": [
         {
          "label": "Slow lowering wrist curl",
          "url": "https://www.youtube.com/watch?v=cGThxYunuFI"
-        },
-        {
-         "label": "Forearm rotations",
-         "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
         }
        ],
        "dose": {
         "sets": 3,
         "n": "15",
         "unit": "reps",
-        "side": "per arm"
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        },
        "noeq": {
-        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Same movement.",
+        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Your free hand lifts the weight up. Then the working arm lowers it slowly over 4 seconds.",
         "videos": [
          {
           "label": "Slow lowering wrist curl",
           "url": "https://www.youtube.com/watch?v=cGThxYunuFI"
-         },
-         {
-          "label": "Forearm rotations",
-          "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
          }
-        ]
+        ],
+        "dose": {
+         "sets": 3,
+         "n": "15",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
        }
       },
       {
-       "text": "Full wrist curl with 3-second lowering. 3 × 15. Then forearm rotations, 2 × 10 each way.",
+       "text": "Full wrist curl, up and down, 3 seconds to lower.",
        "videos": [
         {
          "label": "Wrist curl",
          "url": "https://www.youtube.com/watch?v=Q7dTbE4kRUY"
-        },
-        {
-         "label": "Forearm rotations",
-         "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
         }
        ],
        "dose": {
         "sets": 3,
         "n": "15",
         "unit": "reps",
-        "side": "per arm"
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        },
        "noeq": {
-        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Same movement.",
+        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Full wrist curl, up and down, 3 seconds to lower.",
         "videos": [
          {
           "label": "Wrist curl",
           "url": "https://www.youtube.com/watch?v=Q7dTbE4kRUY"
-         },
-         {
-          "label": "Forearm rotations",
-          "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
          }
-        ]
+        ],
+        "dose": {
+         "sets": 3,
+         "n": "15",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
        }
       },
       {
-       "text": "Full wrist curl, heavier or slower, 3 × 15. Then forearm rotations holding the dumbbell further toward one end, 2 × 10 each way.",
+       "text": "Full wrist curl, heavier or slower.",
        "videos": [
         {
          "label": "Wrist curl",
          "url": "https://www.youtube.com/watch?v=Q7dTbE4kRUY"
-        },
-        {
-         "label": "Forearm rotations",
-         "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
         }
        ],
        "dose": {
         "sets": 3,
         "n": "15",
         "unit": "reps",
-        "side": "per arm"
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        },
        "noeq": {
-        "text": "Full wrist curl with a full bottle, 3 × 15. Then forearm rotations holding a hammer, or a bottle by one end, 2 × 10 each way.",
+        "text": "Use a full 1.5 L water bottle instead of the dumbbell. Full wrist curl, heavier or slower.",
         "videos": [
          {
           "label": "Wrist curl",
           "url": "https://www.youtube.com/watch?v=Q7dTbE4kRUY"
+         }
+        ],
+        "dose": {
+         "sets": 3,
+         "n": "15",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "fri-c-rot",
+     "section": "Strength: 23 min",
+     "code": "E",
+     "title": "Forearm rotations",
+     "detail": "Forearm on your thigh, elbow bent. Slowly turn your palm up, then down.",
+     "bullets": [],
+     "how": null,
+     "note": "Up to 3/10 elbow pain during this is fine if it settles by the next day.",
+     "levelKey": "tue-c",
+     "levels": [
+      {
+       "text": "Hold the dumbbell in the middle.",
+       "videos": [
+        {
+         "label": "Isometric hold",
+         "url": "https://www.youtube.com/watch?v=jSX3SJwFv20"
+        }
+       ],
+       "dose": {
+        "sets": 0,
+        "n": "10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
          },
          {
-          "label": "Forearm rotations",
-          "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
+          "label": "Right arm"
          }
-        ]
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
+       },
+       "noeq": {
+        "text": "Hold a hammer, or a full bottle by one end.",
+        "videos": [
+         {
+          "label": "Isometric hold",
+          "url": "https://www.youtube.com/watch?v=jSX3SJwFv20"
+         }
+        ],
+        "dose": {
+         "sets": 0,
+         "n": "10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
+       }
+      },
+      {
+       "text": "Hold the dumbbell in the middle.",
+       "videos": [
+        {
+         "label": "Forearm rotations",
+         "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
+        }
+       ],
+       "dose": {
+        "sets": 2,
+        "n": "10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
+       },
+       "noeq": {
+        "text": "Hold a hammer, or a full bottle by one end.",
+        "videos": [
+         {
+          "label": "Slow lowering wrist curl",
+          "url": "https://www.youtube.com/watch?v=cGThxYunuFI"
+         }
+        ],
+        "dose": {
+         "sets": 2,
+         "n": "10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
+       }
+      },
+      {
+       "text": "Hold the dumbbell in the middle.",
+       "videos": [
+        {
+         "label": "Forearm rotations",
+         "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
+        }
+       ],
+       "dose": {
+        "sets": 2,
+        "n": "10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
+       },
+       "noeq": {
+        "text": "Hold a hammer, or a full bottle by one end.",
+        "videos": [
+         {
+          "label": "Wrist curl",
+          "url": "https://www.youtube.com/watch?v=Q7dTbE4kRUY"
+         }
+        ],
+        "dose": {
+         "sets": 2,
+         "n": "10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
+       }
+      },
+      {
+       "text": "Hold the dumbbell further toward one end: it is harder.",
+       "videos": [
+        {
+         "label": "Forearm rotations",
+         "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
+        }
+       ],
+       "dose": {
+        "sets": 2,
+        "n": "10",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
+       },
+       "noeq": {
+        "text": "Hold a hammer, or a full bottle by one end.",
+        "videos": [
+         {
+          "label": "Wrist curl",
+          "url": "https://www.youtube.com/watch?v=Q7dTbE4kRUY"
+         }
+        ],
+        "dose": {
+         "sets": 2,
+         "n": "10",
+         "unit": "reps",
+         "parts": [
+          {
+           "label": "Left arm"
+          },
+          {
+           "label": "Right arm"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
        }
       }
      ]
@@ -3104,7 +4818,7 @@
      "id": "fri-3-0",
      "section": "Cool-down: 3 min",
      "title": "Doorway chest stretch",
-     "detail": "",
+     "detail": "Forearm on the door frame, elbow at shoulder height. Turn your chest gently away from it.",
      "videos": [
       {
        "label": "Doorway chest stretch",
@@ -3115,7 +4829,15 @@
       "sets": 1,
       "n": "30",
       "unit": "s",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left arm"
+       },
+       {
+        "label": "Right arm"
+       }
+      ],
+      "tip": "Finish the first side, then do the other."
      }
     },
     {
@@ -3136,8 +4858,7 @@
      "dose": {
       "sets": 1,
       "n": "5",
-      "unit": "breaths",
-      "side": null
+      "unit": "breaths"
      }
     }
    ]
@@ -3154,19 +4875,23 @@
      "section": "Walk: 30 min",
      "title": "Walk: 30 min",
      "detail": "Brisk pace on the walking pad. You can swim instead if that feels good.",
-     "videos": [],
+     "videos": [
+      {
+       "label": "Walking on a treadmill",
+       "url": "https://www.youtube.com/watch?v=xBr64BIyr-M"
+      }
+     ],
      "dose": {
       "sets": 1,
       "n": "30",
-      "unit": "min",
-      "side": null
+      "unit": "min"
      }
     },
     {
      "id": "sat-1-0",
      "section": "Warm-up: 4 min",
      "title": "Cat-cow",
-     "detail": "",
+     "detail": "1 rep = round your back up, then let it sink down.",
      "videos": [
       {
        "label": "Cat-cow",
@@ -3176,8 +4901,7 @@
      "dose": {
       "sets": 1,
       "n": "6",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -3194,8 +4918,7 @@
      "dose": {
       "sets": 1,
       "n": "8",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -3212,8 +4935,7 @@
      "dose": {
       "sets": 1,
       "n": "6",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -3230,8 +4952,7 @@
      "dose": {
       "sets": 1,
       "n": "8",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
@@ -3249,7 +4970,16 @@
       "sets": 1,
       "n": "5",
       "unit": "reps",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left arm + right leg"
+       },
+       {
+        "label": "Right arm + left leg"
+       }
+      ],
+      "tip": "Switch sides every rep: one left, one right. 5 on each side, 10 reps in total.",
+      "alt": true
      }
     },
     {
@@ -3270,7 +5000,12 @@
          "label": "Sit-to-stand",
          "url": "https://www.youtube.com/watch?v=qveKmiXEkIQ"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
+       }
       },
       {
        "text": "Goblet squat down to touch the chair, holding one 5 kg dumbbell at your chest.",
@@ -3287,7 +5022,17 @@
           "label": "Sit-to-stand",
           "url": "https://www.youtube.com/watch?v=qveKmiXEkIQ"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-12",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -3305,7 +5050,17 @@
           "label": "Bodyweight squat",
           "url": "https://www.youtube.com/watch?v=ZLJBfYF_oO0"
          }
-        ]
+        ],
+        "dose": {
+         "sets": "S",
+         "n": "8-12",
+         "unit": "reps"
+        }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -3328,18 +5083,25 @@
          "sets": "S",
          "n": "5-8",
          "unit": "reps",
-         "side": "per leg"
+         "parts": [
+          {
+           "label": "Left leg"
+          },
+          {
+           "label": "Right leg"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The named leg does the standing up."
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       }
      ],
-     "sectionNote": "Do A1, rest 45 s, do A2, rest 45 s. Repeat until all sets are done. Then B1 and B2, then C.",
-     "dose": {
-      "sets": "S",
-      "n": "8-12",
-      "unit": "reps",
-      "side": null
-     }
+     "sectionNote": "Do A1, rest 45 s, do A2, rest 45 s. Repeat until all sets are done. Then B1 and B2, then C."
     },
     {
      "id": "sat-a2",
@@ -3359,7 +5121,12 @@
          "label": "Incline push-up",
          "url": "https://www.youtube.com/watch?v=76TQU7iZlsI"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-12",
+        "unit": "reps"
+       }
       },
       {
        "text": "Hands on the seat of a sturdy chair or the sofa arm.",
@@ -3368,7 +5135,12 @@
          "label": "Incline push-up",
          "url": "https://www.youtube.com/watch?v=76TQU7iZlsI"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-12",
+        "unit": "reps"
+       }
       },
       {
        "text": "Full push-up on the floor.",
@@ -3377,7 +5149,12 @@
          "label": "Push-up",
          "url": "https://www.youtube.com/watch?v=WDIpL0pjun0"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-12",
+        "unit": "reps"
+       }
       },
       {
        "text": "Feet on a chair, or take 3 seconds to lower.",
@@ -3386,15 +5163,14 @@
          "label": "Push-up",
          "url": "https://www.youtube.com/watch?v=WDIpL0pjun0"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "6-12",
+        "unit": "reps"
+       }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "6-12",
-      "unit": "reps",
-      "side": null
-     }
+     ]
     },
     {
      "id": "sat-b1",
@@ -3414,7 +5190,12 @@
          "label": "Hip hinge wall drill",
          "url": "https://www.youtube.com/watch?v=seMtcXDB3uQ"
         }
-       ]
+       ],
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
+       }
       },
       {
        "text": "A 5 kg dumbbell in each hand. Lower to just below your knees.",
@@ -3436,8 +5217,21 @@
          "sets": "S",
          "n": "8-10",
          "unit": "reps",
-         "side": "per leg"
+         "parts": [
+          {
+           "label": "Left leg"
+          },
+          {
+           "label": "Right leg"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The named leg is the one you stand on."
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
@@ -3460,12 +5254,25 @@
          "sets": "S",
          "n": "8-10",
          "unit": "reps",
-         "side": "per leg"
+         "parts": [
+          {
+           "label": "Left leg"
+          },
+          {
+           "label": "Right leg"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The named leg is the one you stand on."
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps"
        }
       },
       {
-       "text": "Staggered stance: most of the weight on the front leg, back toes only for balance. Do both sides.",
+       "text": "Staggered stance: most of the weight on the front leg, back toes only for balance.",
        "videos": [
         {
          "label": "Staggered RDL",
@@ -3484,17 +5291,33 @@
          "sets": "S",
          "n": "8-10",
          "unit": "reps",
-         "side": "per leg"
+         "parts": [
+          {
+           "label": "Left leg"
+          },
+          {
+           "label": "Right leg"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set. The named leg is the one you stand on."
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left leg in front"
+         },
+         {
+          "label": "Right leg in front"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set. The front leg does the work."
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "8-12",
-      "unit": "reps",
-      "side": null
-     }
+     ]
     },
     {
      "id": "sat-b2",
@@ -3526,9 +5349,22 @@
         "dose": {
          "sets": "S",
          "n": "8-12",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       },
       {
@@ -3550,9 +5386,22 @@
         "dose": {
          "sets": "S",
          "n": "8-12",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       },
       {
@@ -3574,9 +5423,22 @@
         "dose": {
          "sets": "S",
          "n": "6-10",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       },
       {
@@ -3598,18 +5460,25 @@
         "dose": {
          "sets": "S",
          "n": "6-10",
-         "unit": "reps",
-         "side": null
+         "unit": "reps"
         }
+       },
+       "dose": {
+        "sets": "S",
+        "n": "8-12",
+        "unit": "reps",
+        "parts": [
+         {
+          "label": "Left arm"
+         },
+         {
+          "label": "Right arm"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        }
       }
-     ],
-     "dose": {
-      "sets": "S",
-      "n": "8-12",
-      "unit": "reps",
-      "side": "per arm"
-     }
+     ]
     },
     {
      "id": "sat-c",
@@ -3623,7 +5492,7 @@
      "levelKey": "sat-c",
      "levels": [
       {
-       "text": "Farmer carry: a 5 kg dumbbell in each hand, walk around the room for 30 s.",
+       "text": "Farmer carry: a 5 kg dumbbell in each hand, walk around the room.",
        "videos": [
         {
          "label": "Farmer carry",
@@ -3633,21 +5502,25 @@
        "dose": {
         "sets": 3,
         "n": "30",
-        "unit": "s",
-        "side": null
+        "unit": "s"
        },
        "noeq": {
-        "text": "Farmer carry with a full shopping bag or water bottle in each hand, 30 s.",
+        "text": "Farmer carry with a full shopping bag or water bottle in each hand.",
         "videos": [
          {
           "label": "Farmer carry",
           "url": "https://www.youtube.com/watch?v=z7E_YU9P1jU"
          }
-        ]
+        ],
+        "dose": {
+         "sets": 3,
+         "n": "30",
+         "unit": "s"
+        }
        }
       },
       {
-       "text": "Same 5 kg dumbbells, 45-60 s.",
+       "text": "Farmer carry, same 5 kg dumbbells, longer walk.",
        "videos": [
         {
          "label": "Farmer carry",
@@ -3656,22 +5529,26 @@
        ],
        "dose": {
         "sets": 3,
-        "n": "45-60",
-        "unit": "s",
-        "side": null
+        "n": "45",
+        "unit": "s"
        },
        "noeq": {
-        "text": "Farmer carry with the same bags, 45-60 s.",
+        "text": "Farmer carry with the same bags, longer walk.",
         "videos": [
          {
           "label": "Farmer carry",
           "url": "https://www.youtube.com/watch?v=z7E_YU9P1jU"
          }
-        ]
+        ],
+        "dose": {
+         "sets": 3,
+         "n": "45",
+         "unit": "s"
+        }
        }
       },
       {
-       "text": "Suitcase carry: one dumbbell in one hand only, 20-30 s per side.",
+       "text": "Suitcase carry: one dumbbell in one hand, the other hand empty.",
        "videos": [
         {
          "label": "Suitcase carry",
@@ -3680,22 +5557,44 @@
        ],
        "dose": {
         "sets": 3,
-        "n": "20-30",
+        "n": "25",
         "unit": "s",
-        "side": "per side"
+        "parts": [
+         {
+          "label": "Left hand"
+         },
+         {
+          "label": "Right hand"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        },
        "noeq": {
-        "text": "Suitcase carry: one heavy bag in one hand only, 20-30 s per side.",
+        "text": "Suitcase carry: one heavy bag in one hand, the other hand empty.",
         "videos": [
          {
           "label": "Suitcase carry",
           "url": "https://www.youtube.com/watch?v=y-hn_Ha1-RE"
          }
-        ]
+        ],
+        "dose": {
+         "sets": 3,
+         "n": "25",
+         "unit": "s",
+         "parts": [
+          {
+           "label": "Left hand"
+          },
+          {
+           "label": "Right hand"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
        }
       },
       {
-       "text": "Suitcase carry, heavier, 30-40 s per side, once your elbow pain stays at 2/10 or less.",
+       "text": "Suitcase carry, heavier. Only once your elbow pain stays at 2/10 or less.",
        "videos": [
         {
          "label": "Suitcase carry",
@@ -3704,18 +5603,40 @@
        ],
        "dose": {
         "sets": 3,
-        "n": "30-40",
+        "n": "35",
         "unit": "s",
-        "side": "per side"
+        "parts": [
+         {
+          "label": "Left hand"
+         },
+         {
+          "label": "Right hand"
+         }
+        ],
+        "tip": "Finish the first side, then do the other. Both together are 1 set."
        },
        "noeq": {
-        "text": "Suitcase carry, heavier bag, 30-40 s per side.",
+        "text": "Suitcase carry with a heavier bag.",
         "videos": [
          {
           "label": "Suitcase carry",
           "url": "https://www.youtube.com/watch?v=y-hn_Ha1-RE"
          }
-        ]
+        ],
+        "dose": {
+         "sets": 3,
+         "n": "35",
+         "unit": "s",
+         "parts": [
+          {
+           "label": "Left hand"
+          },
+          {
+           "label": "Right hand"
+          }
+         ],
+         "tip": "Finish the first side, then do the other. Both together are 1 set."
+        }
        }
       }
      ]
@@ -3739,15 +5660,14 @@
      "dose": {
       "sets": 2,
       "n": "15-20",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
      "id": "sat-3-0",
      "section": "Cool-down: 3 min",
      "title": "Hip flexor stretch",
-     "detail": "",
+     "detail": "Squeeze the glute of the back leg and lean forward a little. Don't arch your lower back.",
      "videos": [
       {
        "label": "Hip flexor stretch",
@@ -3758,7 +5678,15 @@
       "sets": 1,
       "n": "30",
       "unit": "s",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left knee down"
+       },
+       {
+        "label": "Right knee down"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. You feel the stretch at the front of the hip on the side of the knee that is down."
      }
     },
     {
@@ -3779,8 +5707,7 @@
      "dose": {
       "sets": 1,
       "n": "5",
-      "unit": "breaths",
-      "side": null
+      "unit": "breaths"
      }
     }
    ]
@@ -3797,12 +5724,16 @@
      "section": "Walk: 30 min",
      "title": "Walk: 30 min",
      "detail": "Easy pace, or a relaxed swim.",
-     "videos": [],
+     "videos": [
+      {
+       "label": "Walking on a treadmill",
+       "url": "https://www.youtube.com/watch?v=xBr64BIyr-M"
+      }
+     ],
      "dose": {
       "sets": 1,
       "n": "30",
-      "unit": "min",
-      "side": null
+      "unit": "min"
      }
     },
     {
@@ -3819,8 +5750,7 @@
      "dose": {
       "sets": 1,
       "n": "5",
-      "unit": "min",
-      "side": null
+      "unit": "min"
      }
     },
     {
@@ -3836,9 +5766,8 @@
      ],
      "dose": {
       "sets": 2,
-      "n": "30-45",
-      "unit": "s",
-      "side": null
+      "n": "45",
+      "unit": "s"
      }
     },
     {
@@ -3855,15 +5784,14 @@
      "dose": {
       "sets": 2,
       "n": "30",
-      "unit": "s",
-      "side": null
+      "unit": "s"
      }
     },
     {
      "id": "sun-2-0",
      "section": "Mobility: 12 min",
      "title": "Cat-cow",
-     "detail": "",
+     "detail": "1 rep = round your back up, then let it sink down.",
      "videos": [
       {
        "label": "Cat-cow",
@@ -3874,15 +5802,14 @@
      "dose": {
       "sets": 1,
       "n": "8",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {
      "id": "sun-2-1",
      "section": "Mobility: 12 min",
      "title": "Half-kneeling hip flexor stretch",
-     "detail": "",
+     "detail": "Squeeze the glute of the back leg and lean forward a little. Don't arch your lower back.",
      "videos": [
       {
        "label": "Hip flexor stretch",
@@ -3893,14 +5820,22 @@
       "sets": 2,
       "n": "30",
       "unit": "s",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left knee down"
+       },
+       {
+        "label": "Right knee down"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set. You feel the stretch at the front of the hip on the side of the knee that is down."
      }
     },
     {
      "id": "sun-2-2",
      "section": "Mobility: 12 min",
      "title": "Figure-4 glute stretch, lying on your back",
-     "detail": "",
+     "detail": "Lie on your back. Cross one ankle over the other knee and pull that thigh toward you.",
      "videos": [
       {
        "label": "Figure-4 stretch",
@@ -3911,45 +5846,74 @@
       "sets": 2,
       "n": "30",
       "unit": "s",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left ankle on knee"
+       },
+       {
+        "label": "Right ankle on knee"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set. Left: left ankle on the right knee. Right: right ankle on the left knee."
      }
     },
     {
      "id": "sun-2-3",
      "section": "Mobility: 12 min",
      "title": "Hamstring stretch with a towel",
-     "detail": "",
+     "detail": "Lie on your back, a towel around one foot, raise the straight leg until you feel a gentle stretch.",
      "videos": [
       {
        "label": "Hamstring stretch",
-       "url": "https://www.youtube.com/watch?v=ZZxJt8X5g1E"
+       "url": "https://www.youtube.com/watch?v=Il1L75v6gq0"
       }
      ],
      "dose": {
       "sets": 2,
       "n": "30",
       "unit": "s",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left leg up"
+       },
+       {
+        "label": "Right leg up"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set."
      }
     },
     {
      "id": "sun-2-4",
      "section": "Mobility: 12 min",
-     "title": "Side leg stretch",
-     "detail": "",
-     "videos": [],
+     "title": "Outer leg stretch with a towel",
+     "detail": "Lie on your back, a towel or band around one foot, that leg straight up. Let it drift a little across your body until you feel a gentle stretch on the outside of the thigh. Both hips stay on the floor.",
+     "videos": [
+      {
+       "label": "Outer leg stretch with a strap",
+       "url": "https://www.youtube.com/watch?v=lsvCMffkmKM"
+      }
+     ],
      "dose": {
       "sets": 2,
       "n": "30",
       "unit": "s",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left leg up"
+       },
+       {
+        "label": "Right leg up"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set."
      }
     },
     {
      "id": "sun-2-5",
      "section": "Mobility: 12 min",
      "title": "Thoracic opener (side-lying book opening)",
-     "detail": "Small range.",
+     "detail": "Lie on your side, knees bent, arms forward. Open the top arm like a book toward the floor behind you, then close it. Small range.",
      "videos": [
       {
        "label": "Thoracic open book",
@@ -3960,14 +5924,22 @@
       "sets": 1,
       "n": "5",
       "unit": "reps",
-      "side": "per side"
+      "parts": [
+       {
+        "label": "Left arm opens"
+       },
+       {
+        "label": "Right arm opens"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Lie on your right side to open the left (top) arm. Then roll over."
      }
     },
     {
      "id": "sun-2-6",
      "section": "Mobility: 12 min",
      "title": "Wrist flexor stretch",
-     "detail": "",
+     "detail": "Arm straight, palm up. The other hand eases the fingers down, gently.",
      "videos": [
       {
        "label": "Wrist flexor stretch",
@@ -3978,7 +5950,15 @@
       "sets": 2,
       "n": "30",
       "unit": "s",
-      "side": "per arm"
+      "parts": [
+       {
+        "label": "Left arm"
+       },
+       {
+        "label": "Right arm"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Both together are 1 set."
      }
     },
     {
@@ -3995,8 +5975,7 @@
      "dose": {
       "sets": 1,
       "n": "8-10",
-      "unit": "reps",
-      "side": null
+      "unit": "reps"
      }
     },
     {

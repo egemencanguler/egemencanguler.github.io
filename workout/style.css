@@ -107,7 +107,6 @@ details p{margin:4px 0}
 .dots i{width:22px;height:8px;border-radius:4px;background:var(--panel2)}
 .dots i.past{background:var(--dim)}
 .dots i.now{background:var(--c)}
-.rest{margin:12px 0 0;color:var(--dim);font-weight:600}
 .again{margin-top:20px}
 
 /* equipment tabs, under the level tabs */
@@ -115,3 +114,30 @@ details p{margin:4px 0}
 .eq button{border:1px dashed var(--line);background:none;border-radius:10px;min-height:44px;font-weight:600;color:var(--dim)}
 .eq button[aria-selected=true]{border:1px solid var(--ok);color:var(--ok);background:rgba(123,216,143,.08)}
 .eq-none{margin:8px 0 0;font-size:14px;color:var(--ok)}
+
+/* left and right: two parts of one set */
+.parts{display:grid;grid-template-columns:1fr 28px 1fr;align-items:stretch}
+.part{background:var(--panel2);border-radius:12px;padding:10px 12px}
+.part small{display:block;font-size:15px;font-weight:600;line-height:1.25;margin-bottom:4px}
+.dose .part .amount{gap:5px}
+.dose .part .amount b{font-size:38px}
+.dose .part .amount span:last-child{font-size:16px}
+.part{display:flex;flex-direction:column;justify-content:space-between}
+.then{display:grid;place-items:center;color:var(--c)}
+.then svg{width:20px;height:20px}
+.tip{margin:8px 0 0;color:#d4d2cc;font-size:15px}
+
+/* timer */
+.t-start{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;margin-top:14px;border-radius:12px;border:2px solid #5fb6ff;background:rgba(95,182,255,.1);color:#5fb6ff;font:700 20px "Barlow Condensed"}
+.t-start svg{width:20px;height:20px}
+.t-start.rest{border:1px solid var(--line);background:none;color:var(--ink)}
+.timer{--t:#5fb6ff;margin-top:14px;padding:14px;border-radius:12px;background:var(--panel2);text-align:center}
+.timer.soft{--t:#ffd166}
+.timer.over{--t:var(--ok)}
+.t-label{font:700 22px "Barlow Condensed";color:var(--t)}
+.t-num{font:700 92px/1 "Barlow Condensed";font-variant-numeric:tabular-nums;color:var(--t);margin:2px 0 8px}
+.t-bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.t-bar i{display:block;height:100%;width:0;background:var(--t)}
+.t-btns{display:flex;gap:8px;margin-top:12px}
+.t-btns button{flex:1;min-height:48px;border-radius:10px;border:1px solid var(--line);background:var(--panel);font-weight:600}
+.t-btns button[hidden]{display:none}
