@@ -88,18 +88,27 @@
     {
      "id": "mon-1-3",
      "section": "Warm-up: 4 min",
-     "title": "Sit-to-stand",
-     "detail": "",
+     "title": "Ankle wall taps",
+     "detail": "Face a wall, one foot a few cm from it. Bend that knee forward until it taps the wall, then come back. Move the foot back a little if it is easy.",
      "videos": [
       {
-       "label": "Sit-to-stand",
-       "url": "https://www.youtube.com/watch?v=qveKmiXEkIQ"
+       "label": "Ankle wall taps",
+       "url": "https://www.youtube.com/watch?v=6HwiyGJrfxI"
       }
      ],
      "dose": {
       "sets": 1,
-      "n": "6",
-      "unit": "reps"
+      "n": "8",
+      "unit": "reps",
+      "parts": [
+       {
+        "label": "Left foot in front"
+       },
+       {
+        "label": "Right foot in front"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Keep the front heel flat on the floor."
      }
     },
     {
@@ -733,18 +742,18 @@
     {
      "id": "mon-3-1",
      "section": "Cool-down: 3 min",
-     "title": "Belly breathing",
-     "detail": "Let the pelvic floor soften on every inhale.",
+     "title": "Knees to chest",
+     "detail": "Lie on your back. Hold behind your thighs and pull both knees gently toward your chest. Breathe slowly. You are doing it right when you feel a mild stretch in your lower back and glutes, with your head resting down. Ease off if anything pinches in the groin or back.",
      "videos": [
       {
-       "label": "Belly breathing for pelvic floor relaxation",
-       "url": "https://www.youtube.com/watch?v=3ja3BkxJpVk"
+       "label": "Double knee to chest",
+       "url": "https://www.youtube.com/watch?v=5R7eWaNWO3U"
       }
      ],
      "dose": {
-      "sets": 1,
-      "n": "5",
-      "unit": "breaths"
+      "sets": 2,
+      "n": "30",
+      "unit": "s"
      }
     }
    ]
