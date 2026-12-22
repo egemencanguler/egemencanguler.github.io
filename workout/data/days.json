@@ -4933,18 +4933,27 @@
     {
      "id": "sat-1-2",
      "section": "Warm-up: 4 min",
-     "title": "Sit-to-stand",
-     "detail": "",
+     "title": "Ankle wall taps",
+     "detail": "Face a wall, one foot a few cm from it. Bend that knee forward until it taps the wall, then come back. Move the foot back a little if it is easy.",
      "videos": [
       {
-       "label": "Sit-to-stand",
-       "url": "https://www.youtube.com/watch?v=qveKmiXEkIQ"
+       "label": "Ankle wall taps",
+       "url": "https://www.youtube.com/watch?v=6HwiyGJrfxI"
       }
      ],
      "dose": {
       "sets": 1,
-      "n": "6",
-      "unit": "reps"
+      "n": "8",
+      "unit": "reps",
+      "parts": [
+       {
+        "label": "Left foot in front"
+       },
+       {
+        "label": "Right foot in front"
+       }
+      ],
+      "tip": "Finish the first side, then do the other. Keep the front heel flat on the floor."
      }
     },
     {
