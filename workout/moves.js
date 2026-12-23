@@ -1,7 +1,7 @@
 /* The moves page: every move and its video, from the same library the workout uses.
    Edits are saved on this phone and show up everywhere the move is used. */
-import { ytId, slug, cleanMove, pruneEdits, mergeMoves, usage } from './lib.js?v=my0as9rd';
-import { $, esc, ICON, loadData, saveEdits, videoBox, playVideo } from './ui.js?v=my0as9rd';
+import { ytId, slug, cleanMove, pruneEdits, mergeMoves, usage } from './lib.js?v=my0b5f1n';
+import { $, esc, ICON, loadData, saveEdits, videoBox, playVideo } from './ui.js?v=my0b5f1n';
 
 let D, USED, filter = '', only = 'all', editing = null;   // editing: a move id, or '+' for a new one
 const DAY = { mon: 'Mon', tue: 'Tue', wed: 'Wed', thu: 'Thu', fri: 'Fri', sat: 'Sat', sun: 'Sun' };
@@ -31,6 +31,7 @@ function card(id) {
   return `<article class="card" id="${esc(id)}">${videoBox(m)}<div class="card-b">
       ${changed(id) ? `<div class="sec changed">${D.base[id] ? 'Changed on this phone' : 'Added on this phone'}</div>` : ''}
       <h2>${esc(m.name)}</h2>
+      ${m.why ? `<p class="why"><b>Why:</b> ${esc(m.why)}</p>` : ''}
       ${m.how ? `<p class="txt">${esc(m.how)}</p>` : ''}${sidesLine(m.sides)}
       ${usedText(id)}
       <button type="button" class="second" data-edit="${esc(id)}">Edit</button></div></article>`;
@@ -42,7 +43,7 @@ function ids() {
     if (only === 'changed' && !changed(id)) return false;
     if (only === 'novideo' && ytId(m.video)) return false;
     if (only === 'unused' && USED[id]) return false;
-    return !q || (m.name + ' ' + m.how).toLowerCase().includes(q);
+    return !q || (m.name + ' ' + m.why + ' ' + m.how).toLowerCase().includes(q);
   }).sort((a, b) => D.moves[a].name.localeCompare(D.moves[b].name));
 }
 function renderList() {
@@ -59,12 +60,13 @@ const show = id => { const el = document.getElementById(id); if (el) el.scrollIn
 
 /* ---------- edit form ---------- */
 function form(id) {
-  const m = id ? D.moves[id] : { name: '', video: '', how: '' }, s = m.sides || {};
+  const m = id ? D.moves[id] : { name: '', video: '', why: '', how: '' }, s = m.sides || {};
   const opt = (v, t) => `<option value="${v}" ${(s.mode || '') === v ? 'selected' : ''}>${t}</option>`;
   return `<form data-id="${esc(id || '')}" novalidate><div id="preview">${videoBox(m)}</div><div class="card-b">
       <h2>${id ? 'Edit move' : 'New move'}</h2>
       <label>Name<input name="name" value="${esc(m.name)}" autocomplete="off"></label>
       <label>YouTube link<input name="video" value="${esc(m.video ? 'https://youtu.be/' + m.video : '')}" inputmode="url" autocomplete="off" placeholder="Paste a YouTube link"></label>
+      <label>Why you do it<textarea name="why" rows="3">${esc(m.why)}</textarea></label>
       <label>How to do it<textarea name="how" rows="5">${esc(m.how)}</textarea></label>
       <label>Left and right<select name="mode">${opt('', 'Both sides at once')}${opt('each', 'One side, then the other')}${opt('alt', 'Switch side every rep')}</select></label>
       <div class="sides" ${s.mode ? '' : 'hidden'}>
@@ -81,7 +83,7 @@ function submit(f) {
   const old = f.dataset.id;
   if (!v('name').trim()) { f.elements.name.focus(); return err('Give the move a name.'); }
   if (v('video').trim() && !ytId(v('video'))) { f.elements.video.focus(); return err('That is not a YouTube video link. Copy it from the Share button in YouTube.'); }
-  const move = cleanMove({ name: v('name'), video: v('video'), how: v('how'), sides: v('mode') && { mode: v('mode'), left: v('left'), right: v('right'), how: v('sidehow') } });
+  const move = cleanMove({ name: v('name'), video: v('video'), why: v('why'), how: v('how'), sides: v('mode') && { mode: v('mode'), left: v('left'), right: v('right'), how: v('sidehow') } });
   if (Object.entries(D.moves).some(([id, m]) => id !== old && m.name.toLowerCase() === move.name.toLowerCase())) return err('Another move already has this name.');
   let id = old;
   if (!id) { const s = slug(move.name); id = s; for (let n = 2; id in D.moves; n++) id = `${s}-${n}`; }

@@ -1,6 +1,6 @@
 /* Shared logic for both pages. No page access in here, so tests can run it with node.
    Data model:
-     moves.json      one entry per move: name, video, how, sides. The only place these live.
+     moves.json      one entry per move: name, video, why, how, sides. The only place these live.
      exercises.json  a move ladder: levels that point to moves by id, plus sets and notes.
      week.json       the days: a list of moves and exercises, by id, with sets.            */
 
@@ -31,7 +31,7 @@ const same = (a, b) => JSON.stringify(sortKeys(a)) === JSON.stringify(sortKeys(b
 function sortKeys(o) { return o && typeof o === 'object' && !Array.isArray(o) ? Object.fromEntries(Object.keys(o).sort().map(k => [k, sortKeys(o[k])])) : o; }
 
 export function cleanMove(m) {
-  const out = { name: String(m.name || '').trim(), video: ytId(m.video) || '', how: String(m.how || '').trim() };
+  const out = { name: String(m.name || '').trim(), video: ytId(m.video) || '', why: String(m.why || '').trim(), how: String(m.how || '').trim() };
   const s = m.sides;
   if (s && (s.mode === 'each' || s.mode === 'alt')) {
     out.sides = { mode: s.mode, left: String(s.left || '').trim() || 'Left', right: String(s.right || '').trim() || 'Right' };
@@ -39,11 +39,13 @@ export function cleanMove(m) {
   }
   return out;
 }
+/* an edit saved before moves had a purpose keeps the published one */
+const fill = (base, id, m) => cleanMove({ why: base[id]?.why, ...m });
 /* drop edits that are now the same as the published move */
 export function pruneEdits(base, edits) {
-  return Object.fromEntries(Object.entries(edits || {}).filter(([id, m]) => m && typeof m === 'object' && !(base[id] && same(cleanMove(base[id]), cleanMove(m)))));
+  return Object.fromEntries(Object.entries(edits || {}).filter(([id, m]) => m && typeof m === 'object' && !(base[id] && same(cleanMove(base[id]), fill(base, id, m)))));
 }
-export const mergeMoves = (base, edits) => ({ ...base, ...Object.fromEntries(Object.entries(edits || {}).map(([id, m]) => [id, cleanMove(m)])) });
+export const mergeMoves = (base, edits) => ({ ...base, ...Object.fromEntries(Object.entries(edits || {}).map(([id, m]) => [id, fill(base, id, m)])) });
 
 /* ---------- a day -> the straight list of cards ---------- */
 /* What one version of a card shows. `use` is anything that points to a move: a level, a no-equipment version or a plain item. */
@@ -54,15 +56,16 @@ function version(use, dose, moves) {
 }
 export function resolveItem(item, data) {
   const { moves, exercises } = data;
+  const setDose = d => item.sets ? d.replace(/^\d+/, item.sets) : d;   // a day can ask for more sets of its main lift
   if (item.exercise) {
     const ex = exercises[item.exercise];
     if (!ex) throw new Error(`Unknown exercise "${item.exercise}"`);
     return {
       id: item.exercise, exercise: item.exercise, title: ex.name, note: item.note || ex.note || '',
       versions: ex.levels.map((lv, i) => {
-        const dose = (item.levelDoses || {})[i + 1] || lv.dose || item.dose || ex.dose;
+        const dose = setDose(lv.dose || ex.dose);
         const v = version(lv, dose, moves);
-        if (lv.noEquipment) v.noEquipment = version(lv.noEquipment, lv.noEquipment.dose || dose, moves);
+        if (lv.noEquipment) v.noEquipment = version(lv.noEquipment, setDose(lv.noEquipment.dose || dose), moves);
         return v;
       }),
     };
@@ -88,11 +91,11 @@ export function steps(day, data, state) {
   let groupNo = 0;
   for (const section of day.sections) for (const entry of section.items) {
     groupNo++;
-    const group = (entry.alternate || [entry]).map(i => resolveItem(i, data))
+    const group = (entry.alternate || [entry]).map(i => ({ ...resolveItem(i, data), rest: i.rest ?? entry.rest ?? section.rest ?? 0 }))
       .filter(c => !c.onlyAt || (state.levels || {})[c.onlyAt.exercise] === c.onlyAt.level);
     const sets = c => { const v = shown(c, state); return v ? v.dose.sets : 1; };
     const most = Math.max(0, ...group.map(sets));
-    for (let s = 1; s <= most; s++) for (const c of group) if (s <= sets(c)) out.push({ card: c, group: groupNo, section: section.name, rest: section.rest || 0, set: s, of: sets(c) });
+    for (let s = 1; s <= most; s++) for (const c of group) if (s <= sets(c)) out.push({ card: c, group: groupNo, section: section.name, rest: c.rest, set: s, of: sets(c) });
   }
   return out;
 }
@@ -130,6 +133,17 @@ export function phaseAt(list, ms) {
   }
   return null; // finished
 }
+
+/* ---------- how long a day takes ----------
+   A careful estimate: 4 s per rep, middle of the rep range, all rests taken, 12 s to change over between cards. */
+export function stepSeconds(st, state) {
+  const v = shown(st.card, state); if (!v) return 60;
+  const two = v.sides ? 2 : 1, d = v.dose, nums = d.n.split('-').map(Number), mid = (nums[0] + nums.at(-1)) / 2;
+  const work = isTimed(d) ? phases(st, state, 'hold').reduce((a, p) => a + p.s, 0)
+    : mid * two * (d.unit === 'steps' ? 1.5 : 4) + (two === 2 && v.sides.mode === 'each' ? 5 : 0);
+  return work + st.rest + 12;
+}
+export const dayMinutes = (day, data, state) => Math.round(steps(day, data, state).reduce((a, s) => a + stepSeconds(s, state), 0) / 60);
 
 /* ---------- where a move is used ---------- */
 export function usage(week, exercises) {

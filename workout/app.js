@@ -1,6 +1,6 @@
 /* The workout page: one straight list, one card per set. All the rules live in lib.js. */
-import { migrateState, steps as makeSteps, shown, levelOf, sidesText, isTimed, phases, phaseAt } from './lib.js?v=my0as9rd';
-import { $, esc, ICON, store, keep, loadData, videoBox, playVideo } from './ui.js?v=my0as9rd';
+import { dayMinutes, migrateState, steps as makeSteps, shown, levelOf, sidesText, isTimed, phases, phaseAt } from './lib.js?v=my0b5f1n';
+import { $, esc, ICON, store, keep, loadData, videoBox, playVideo } from './ui.js?v=my0b5f1n';
 
 const KEY = 'workout.v3';   // which day and card you are on, and the level per exercise
 const S = migrateState(store(KEY, {}));
@@ -100,6 +100,7 @@ function cardBody(st, list) {
       ${c.exercise ? `<div class="levels" style="--n:${c.versions.length}" role="tablist" aria-label="Level">${c.versions.map((_, i) =>
         `<button type="button" role="tab" data-lv="${i + 1}" aria-selected="${lv === i + 1}">Level ${i + 1}</button>`).join('')}</div>` : ''}
       ${eq}
+      ${v.move.why ? `<p class="why"><b>Why:</b> ${esc(v.move.why)}</p>` : ''}
       ${doseHTML(v)}
       ${timerHTML(st, 'hold')}
       ${v.text ? `<p class="lvl">${esc(v.text)}</p>` : ''}
@@ -118,7 +119,7 @@ function render() {
   $('#days').innerHTML = DATA.week.map(x => `<button type="button" role="tab" data-day="${x.key}" aria-selected="${x === d}">
       <b>${esc(x.key[0].toUpperCase() + x.key.slice(1))}</b><small>${esc(x.type === 'recovery' ? 'Rest' : x.short)}</small></button>`).join('');
   $('#view').innerHTML = `
-    <div class="hero"><h1>${esc(d.title)}</h1><a href="moves.html">All moves</a></div>
+    <div class="hero"><h1>${esc(d.title)}</h1><span>About ${dayMinutes(d, DATA, S)} min</span><a href="moves.html">All moves</a></div>
     ${list.map((st, i) => i < at
       ? `<article class="card is-done" data-i="${i}"><button type="button" class="row" data-back aria-label="Go back to ${esc(titleOf(st.card))}">
            <span class="tick">${ICON.check}</span><b>${esc(titleOf(st.card))}</b><small>${st.of > 1 ? `Set ${st.set} of ${st.of}` : ''}</small></button></article>`

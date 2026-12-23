@@ -1,7 +1,7 @@
 {
  "squat": {"name": "Squat", "dose": "2x8-12", "levels": [
   {"move": "sit-to-stand", "text": "No weight."},
-  {"move": "goblet-squat", "text": "Go down until you touch the chair. 5 kg.", "noEquipment": {"move": "sit-to-stand", "text": "Tap the seat lightly, 3 seconds down."}},
+  {"move": "goblet-box-squat", "text": "5 kg.", "noEquipment": {"move": "sit-to-stand", "text": "Tap the seat lightly, 3 seconds down."}},
   {"move": "goblet-squat", "text": "No chair, as deep as you can with a straight back. 3 seconds to lower.", "noEquipment": {"move": "bodyweight-squat", "text": "No chair, 3 seconds down, 2-second pause at the bottom."}},
   {"move": "goblet-squat", "text": "Heavier dumbbell (10-24 kg), or add a 2-second pause at the bottom.", "noEquipment": {"move": "single-leg-sit-to-stand", "dose": "2x5-8"}}
  ]},
@@ -28,7 +28,7 @@
   {"move": "weighted-dead-bug", "noEquipment": {"move": "dead-bug", "text": "3-second hold each time the arm and leg are out."}}
  ]},
  "push-up": {"name": "Push-up", "dose": "2x6-12", "levels": [
-  {"move": "incline-push-up", "text": "Hands on a wall or kitchen counter."},
+  {"move": "wall-push-up", "text": "If you reach 12 easily, put your hands on the kitchen counter instead."},
   {"move": "incline-push-up", "text": "Hands on the seat of a sturdy chair or the sofa arm."},
   {"move": "push-up", "text": "Full push-up on the floor."},
   {"move": "push-up", "text": "Feet on a chair, or take 3 seconds to lower."}
@@ -40,8 +40,8 @@
   {"move": "one-arm-row", "text": "14 kg and up, 3 seconds to lower.", "noEquipment": {"move": "table-row", "text": "Legs straight, 3 seconds to lower.", "dose": "2x6-10"}}
  ]},
  "floor-press": {"name": "Floor press", "dose": "2x8-12", "levels": [
-  {"move": "floor-press", "text": "One dumbbell held with both hands.", "noEquipment": {"move": "knee-push-up", "text": "Slow."}},
-  {"move": "floor-press", "text": "Two 5 kg dumbbells.", "noEquipment": {"move": "knee-push-up", "text": "3 seconds down."}},
+  {"move": "floor-press", "text": "A 5 kg dumbbell in each hand.", "noEquipment": {"move": "knee-push-up", "text": "Slow."}},
+  {"move": "floor-press", "text": "Two 5 kg dumbbells, 3 seconds to lower.", "noEquipment": {"move": "knee-push-up", "text": "3 seconds down."}},
   {"move": "floor-press", "text": "Heavier, 8-15 kg each.", "noEquipment": {"move": "close-grip-push-up", "text": "3 seconds down."}},
   {"move": "single-arm-floor-press", "noEquipment": {"move": "close-grip-push-up", "text": "Feet on a chair."}}
  ]},
@@ -58,7 +58,7 @@
   {"move": "pullover", "text": "14 kg and up, or a 2-second stretch at the bottom.", "noEquipment": {"move": "towel-lat-pulldown", "text": "Pull as hard as you can, 3-second hold at the bottom.", "dose": "2x6-8"}}
  ]},
  "elbow": {"name": "Golfer's elbow", "dose": "3x15", "note": "Up to 3/10 elbow pain during this is fine if it settles by the next day.", "levels": [
-  {"move": "wrist-hold", "text": "Use a water bottle if 5 kg is too heavy.", "dose": "5x40s", "noEquipment": {"move": "wrist-hold", "text": "Use a full 1.5 L water bottle."}},
+  {"move": "wrist-hold", "text": "Use a water bottle if 5 kg is too heavy.", "dose": "3x40s", "noEquipment": {"move": "wrist-hold", "text": "Use a full 1.5 L water bottle."}},
   {"move": "wrist-curl-lowering", "text": "5 kg, or a water bottle if that is too heavy.", "noEquipment": {"move": "wrist-curl-lowering", "text": "Use a full 1.5 L water bottle."}},
   {"move": "wrist-curl", "text": "5 kg.", "noEquipment": {"move": "wrist-curl", "text": "Use a full 1.5 L water bottle."}},
   {"move": "wrist-curl", "text": "Heavier or slower.", "noEquipment": {"move": "wrist-curl", "text": "Use a full 1.5 L water bottle."}}
@@ -77,9 +77,9 @@
  ]},
  "side-plank": {"name": "Side plank", "dose": "2x20s", "levels": [
   {"move": "wall-side-plank"},
-  {"move": "side-plank", "text": "On your forearm and knees."},
-  {"move": "side-plank", "text": "On your forearm and feet.", "dose": "2x25s"},
-  {"move": "side-plank", "text": "On your forearm and feet, longer hold. Lift the top leg if that gets easy.", "dose": "2x35s"}
+  {"move": "knee-side-plank"},
+  {"move": "side-plank", "text": "Full side plank.", "dose": "2x25s"},
+  {"move": "side-plank", "text": "Longer hold. Lift the top leg if that gets easy.", "dose": "2x35s"}
  ]},
  "bird-dog": {"name": "Bird dog", "dose": "2x6-8", "levels": [
   {"move": "toe-slide"},

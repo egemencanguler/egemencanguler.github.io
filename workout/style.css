@@ -27,6 +27,7 @@ main{max-width:680px;margin:0 auto;padding:0 14px}
 
 /* day header */
 .hero{padding:20px 2px 8px;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.hero span{flex:none;color:#aeb4bc;font-size:15px}
 .hero a{flex:none;font-weight:600;padding:8px 0}
 
 /* cards */
@@ -36,6 +37,8 @@ main{max-width:680px;margin:0 auto;padding:0 14px}
 .sec{font-size:13px;color:var(--dim);font-weight:600;margin-bottom:4px}
 .card.is-current .sec{color:var(--acc)}
 .txt{margin:10px 0 0;color:#d4d2cc}
+.why{margin:10px 0 0;padding-left:12px;border-left:3px solid #3d434b;color:#aeb4bc;font-size:15px}
+.why b{color:#d4d2cc}
 .card ul{margin:10px 0 0;padding-left:20px;color:#d4d2cc}
 .card li{margin-bottom:4px}
 .note{border-left:3px solid var(--acc);padding:4px 0 4px 10px;color:var(--dim);font-size:15px;margin:12px 0 0}

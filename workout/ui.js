@@ -1,5 +1,5 @@
 /* Pieces both pages use: loading the data, the edits saved on this phone, icons and the video box. */
-import { ytId, pruneEdits, mergeMoves } from './lib.js?v=my0as9rd';
+import { ytId, pruneEdits, mergeMoves } from './lib.js?v=my0b5f1n';
 
 export const $ = (s, el = document) => el.querySelector(s);
 export const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
