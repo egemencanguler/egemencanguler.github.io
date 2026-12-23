@@ -1,0 +1,138 @@
+{
+ "squat": {"name": "Squat", "dose": "2x8-12", "levels": [
+  {"move": "sit-to-stand", "text": "No weight."},
+  {"move": "goblet-squat", "text": "Go down until you touch the chair. 5 kg.", "noEquipment": {"move": "sit-to-stand", "text": "Tap the seat lightly, 3 seconds down."}},
+  {"move": "goblet-squat", "text": "No chair, as deep as you can with a straight back. 3 seconds to lower.", "noEquipment": {"move": "bodyweight-squat", "text": "No chair, 3 seconds down, 2-second pause at the bottom."}},
+  {"move": "goblet-squat", "text": "Heavier dumbbell (10-24 kg), or add a 2-second pause at the bottom.", "noEquipment": {"move": "single-leg-sit-to-stand", "dose": "2x5-8"}}
+ ]},
+ "split-squat": {"name": "Split squat", "dose": "2x8-12", "levels": [
+  {"move": "split-squat", "text": "Hold a chair for balance. Lower only halfway."},
+  {"move": "split-squat", "text": "Full range, back knee almost touching the floor, bodyweight."},
+  {"move": "split-squat", "text": "Hold a dumbbell in each hand.", "noEquipment": {"move": "split-squat", "text": "Bodyweight, 3 seconds down, 2-second pause just above the floor."}},
+  {"move": "bulgarian-split-squat", "text": "Holding dumbbells.", "noEquipment": {"move": "bulgarian-split-squat", "text": "Bodyweight only, 3 seconds down."}}
+ ]},
+ "bridge": {"name": "Glute bridge", "dose": "2x10-15", "levels": [
+  {"move": "glute-bridge", "text": "Bodyweight, small range."},
+  {"move": "glute-bridge", "text": "Dumbbell on your hips, 2-second hold at the top.", "noEquipment": {"move": "glute-bridge-march", "dose": "2x8-12"}},
+  {"move": "single-leg-bridge", "dose": "2x8-12"},
+  {"move": "hip-thrust", "noEquipment": {"move": "single-leg-hip-thrust", "dose": "2x8-12"}}
+ ]},
+ "inner-thigh": {"name": "Inner thigh", "dose": "2x10-15", "note": "These muscles sit close to the testicle. Stop at any change in testicle or groin feeling. The harder versions (Copenhagen planks) stay out until your doctor or physio clears them.", "levels": [
+  {"move": "inner-thigh-lift"},
+  {"move": "inner-thigh-lift", "text": "With a 3-second hold at the top of every rep."}
+ ]},
+ "dead-bug": {"name": "Dead bug", "dose": "2x6-10", "levels": [
+  {"move": "heel-slides"},
+  {"move": "heel-taps"},
+  {"move": "dead-bug"},
+  {"move": "weighted-dead-bug", "noEquipment": {"move": "dead-bug", "text": "3-second hold each time the arm and leg are out."}}
+ ]},
+ "push-up": {"name": "Push-up", "dose": "2x6-12", "levels": [
+  {"move": "incline-push-up", "text": "Hands on a wall or kitchen counter."},
+  {"move": "incline-push-up", "text": "Hands on the seat of a sturdy chair or the sofa arm."},
+  {"move": "push-up", "text": "Full push-up on the floor."},
+  {"move": "push-up", "text": "Feet on a chair, or take 3 seconds to lower."}
+ ]},
+ "row": {"name": "One-arm row", "dose": "2x8-12", "levels": [
+  {"move": "one-arm-row", "text": "5 kg dumbbell.", "noEquipment": {"move": "towel-row"}},
+  {"move": "one-arm-row", "text": "5 kg with a 2-second squeeze at the top.", "noEquipment": {"move": "towel-row", "text": "With a 2-second squeeze at the top."}},
+  {"move": "one-arm-row", "text": "8-12 kg.", "noEquipment": {"move": "table-row", "text": "Knees bent.", "dose": "2x6-10"}},
+  {"move": "one-arm-row", "text": "14 kg and up, 3 seconds to lower.", "noEquipment": {"move": "table-row", "text": "Legs straight, 3 seconds to lower.", "dose": "2x6-10"}}
+ ]},
+ "floor-press": {"name": "Floor press", "dose": "2x8-12", "levels": [
+  {"move": "floor-press", "text": "One dumbbell held with both hands.", "noEquipment": {"move": "knee-push-up", "text": "Slow."}},
+  {"move": "floor-press", "text": "Two 5 kg dumbbells.", "noEquipment": {"move": "knee-push-up", "text": "3 seconds down."}},
+  {"move": "floor-press", "text": "Heavier, 8-15 kg each.", "noEquipment": {"move": "close-grip-push-up", "text": "3 seconds down."}},
+  {"move": "single-arm-floor-press", "noEquipment": {"move": "close-grip-push-up", "text": "Feet on a chair."}}
+ ]},
+ "rear-shoulder": {"name": "Rear shoulder", "dose": "2x12-20", "note": "No band yet? Use Level 3 with a light water bottle.", "levels": [
+  {"move": "band-pull-apart", "text": "Light band.", "noEquipment": {"move": "shoulder-blade-squeeze"}},
+  {"move": "band-pull-apart", "text": "Thicker band, or a 2-second hold with arms wide.", "noEquipment": {"move": "prone-t-raise"}},
+  {"move": "rear-raise", "text": "2-5 kg dumbbell, or a light water bottle.", "dose": "2x10-15", "noEquipment": {"move": "prone-ytw", "dose": "2x6-10"}},
+  {"move": "rear-raise", "text": "3-second lower, or a heavier dumbbell.", "dose": "2x10-15", "noEquipment": {"move": "prone-ytw", "text": "3-second hold in each shape.", "dose": "2x6-8"}}
+ ]},
+ "pullover": {"name": "Pullover", "dose": "2x8-12", "levels": [
+  {"move": "pullover", "text": "5 kg.", "noEquipment": {"move": "prone-lat-pulldown", "dose": "2x10-12"}},
+  {"move": "pullover", "text": "5 kg, 3 seconds to lower.", "noEquipment": {"move": "prone-lat-pulldown", "text": "2-second squeeze at the bottom.", "dose": "2x10-12"}},
+  {"move": "pullover", "text": "Heavier, 8-12 kg.", "noEquipment": {"move": "towel-lat-pulldown", "dose": "2x8-10"}},
+  {"move": "pullover", "text": "14 kg and up, or a 2-second stretch at the bottom.", "noEquipment": {"move": "towel-lat-pulldown", "text": "Pull as hard as you can, 3-second hold at the bottom.", "dose": "2x6-8"}}
+ ]},
+ "elbow": {"name": "Golfer's elbow", "dose": "3x15", "note": "Up to 3/10 elbow pain during this is fine if it settles by the next day.", "levels": [
+  {"move": "wrist-hold", "text": "Use a water bottle if 5 kg is too heavy.", "dose": "5x40s", "noEquipment": {"move": "wrist-hold", "text": "Use a full 1.5 L water bottle."}},
+  {"move": "wrist-curl-lowering", "text": "5 kg, or a water bottle if that is too heavy.", "noEquipment": {"move": "wrist-curl-lowering", "text": "Use a full 1.5 L water bottle."}},
+  {"move": "wrist-curl", "text": "5 kg.", "noEquipment": {"move": "wrist-curl", "text": "Use a full 1.5 L water bottle."}},
+  {"move": "wrist-curl", "text": "Heavier or slower.", "noEquipment": {"move": "wrist-curl", "text": "Use a full 1.5 L water bottle."}}
+ ]},
+ "deadlift": {"name": "Romanian deadlift", "dose": "2x8-12", "note": "This is the most important lift for your back. Go up in weight slowly: +1-2 kg only when all sets are clean and your back feels the same or better the next morning.", "levels": [
+  {"move": "hip-hinge", "text": "No weight."},
+  {"move": "romanian-deadlift", "text": "A 5 kg dumbbell in each hand. Lower to just below your knees.", "noEquipment": {"move": "single-leg-rdl", "text": "Fingertips on a wall for balance.", "dose": "2x8-10"}},
+  {"move": "romanian-deadlift", "text": "Heavier dumbbells (8-20 kg each), 3 seconds to lower.", "noEquipment": {"move": "single-leg-rdl", "text": "No support, 3 seconds down.", "dose": "2x8-10"}},
+  {"move": "staggered-rdl", "noEquipment": {"move": "single-leg-rdl", "text": "3 seconds down, 2-second pause at the bottom.", "dose": "2x8-10"}}
+ ]},
+ "step-up": {"name": "Step-up", "dose": "2x8-12", "levels": [
+  {"move": "step-up", "text": "Low step (15-20 cm), holding a wall or rail."},
+  {"move": "step-up", "text": "Higher step (about 30 cm), no support."},
+  {"move": "step-up", "text": "Holding a dumbbell in each hand.", "noEquipment": {"move": "step-up", "text": "Higher step, bodyweight only, 3 seconds to step down."}},
+  {"move": "step-up", "text": "Knee-height step with dumbbells, 3 seconds to step down.", "noEquipment": {"move": "step-up", "text": "Knee-height step, bodyweight only, 4 seconds to step down. No push from the back foot."}}
+ ]},
+ "side-plank": {"name": "Side plank", "dose": "2x20s", "levels": [
+  {"move": "wall-side-plank"},
+  {"move": "side-plank", "text": "On your forearm and knees."},
+  {"move": "side-plank", "text": "On your forearm and feet.", "dose": "2x25s"},
+  {"move": "side-plank", "text": "On your forearm and feet, longer hold. Lift the top leg if that gets easy.", "dose": "2x35s"}
+ ]},
+ "bird-dog": {"name": "Bird dog", "dose": "2x6-8", "levels": [
+  {"move": "toe-slide"},
+  {"move": "bird-dog", "text": "Hold 5 seconds each time."},
+  {"move": "bird-dog", "text": "Hold 8 seconds each time, moving very slowly."},
+  {"move": "bird-dog", "text": "With a light loop band around your feet or a light weight in your hand.", "noEquipment": {"move": "bird-dog-crunch"}}
+ ]},
+ "side-glute": {"name": "Side glute", "dose": "2x12-15", "note": "This strengthens the side glute, which keeps your pelvis level when you walk and stand.", "levels": [
+  {"move": "side-lying-leg-raise", "text": "Bodyweight."},
+  {"move": "side-lying-leg-raise", "text": "3-second hold at the top of every rep."},
+  {"move": "side-lying-leg-raise", "text": "Loop band around your ankles.", "noEquipment": {"move": "side-lying-leg-raise", "text": "3-second hold at the top, then 3 small pulses."}},
+  {"move": "lateral-band-walk", "dose": "2x10-15 steps", "noEquipment": {"move": "side-plank-clamshell", "dose": "2x10-12"}}
+ ]},
+ "hamstring-curl": {"name": "Hamstring curl", "dose": "2x8-12", "levels": [
+  {"move": "towel-hamstring-curl", "text": "Slide the heels out over 3 seconds, lower the hips, then reset. No pulling back yet."},
+  {"move": "towel-hamstring-curl", "text": "Slide out and pull back in, hips up the whole time."},
+  {"move": "towel-hamstring-curl", "text": "Same, 3 seconds to slide out."},
+  {"move": "single-leg-hamstring-curl", "dose": "2x6-10"}
+ ]},
+ "overhead-press": {"name": "One-arm press", "dose": "2x8-12", "levels": [
+  {"move": "seated-press", "text": "5 kg.", "noEquipment": {"move": "pike-push-up", "text": "Hands on the sofa seat.", "dose": "2x6-10"}},
+  {"move": "half-kneeling-press", "text": "5 kg.", "noEquipment": {"move": "pike-push-up", "text": "On the floor.", "dose": "2x6-10"}},
+  {"move": "half-kneeling-press", "text": "8-12 kg.", "noEquipment": {"move": "pike-push-up", "text": "On the floor, 3 seconds down.", "dose": "2x6-10"}},
+  {"move": "standing-press", "text": "Heavier, 3 seconds to lower.", "noEquipment": {"move": "pike-push-up", "text": "Feet on a chair.", "dose": "2x5-8"}}
+ ]},
+ "anti-twist": {"name": "Anti-twist core", "dose": "2x8-10", "note": "This trains your core to resist twisting, which protects the back without crunches.", "levels": [
+  {"move": "heel-taps", "text": "No band yet."},
+  {"move": "pallof-press", "noEquipment": {"move": "kneeling-shoulder-taps"}},
+  {"move": "pallof-press", "text": "5-second hold with arms straight, or a stronger band.", "noEquipment": {"move": "kneeling-shoulder-taps", "text": "2-second pause on each tap."}},
+  {"move": "pallof-press", "text": "Half-kneeling, or step further from the door.", "noEquipment": {"move": "plank-shoulder-taps"}}
+ ]},
+ "biceps": {"name": "Biceps curl", "dose": "2x10-15", "note": "If the curl hurts your elbow, skip it.", "levels": [
+  {"move": "hammer-curl", "text": "5 kg.", "noEquipment": {"move": "towel-curl", "dose": "2x8-10"}},
+  {"move": "hammer-curl", "text": "5 kg, slower: 4 seconds down.", "noEquipment": {"move": "towel-curl", "text": "3 seconds up, resist harder.", "dose": "2x8-10"}},
+  {"move": "hammer-curl", "text": "8-10 kg.", "noEquipment": {"move": "towel-curl", "text": "Resist hard all the way.", "dose": "2x8-10"}},
+  {"move": "hammer-curl", "text": "12 kg and up.", "noEquipment": {"move": "towel-curl", "text": "3-second hold at the top.", "dose": "2x8-10"}}
+ ]},
+ "triceps": {"name": "Triceps extension", "dose": "2x10-15", "levels": [
+  {"move": "triceps-extension", "text": "5 kg.", "noEquipment": {"move": "close-grip-knee-push-up"}},
+  {"move": "triceps-extension", "text": "5 kg, slower: 4 seconds down.", "noEquipment": {"move": "close-grip-knee-push-up", "text": "3 seconds down."}},
+  {"move": "triceps-extension", "text": "8-10 kg.", "noEquipment": {"move": "close-grip-push-up"}},
+  {"move": "triceps-extension", "text": "12 kg and up.", "noEquipment": {"move": "close-grip-push-up", "text": "3 seconds down."}}
+ ]},
+ "lateral-raise": {"name": "Lateral raise", "dose": "2x12-15", "levels": [
+  {"move": "lateral-raise", "text": "Elbows bent at 90°, 5 kg in each hand.", "noEquipment": {"move": "lateral-raise", "text": "A full 1.5 L water bottle in each hand. Elbows bent at 90°.", "dose": "2x12-20"}},
+  {"move": "lateral-raise", "text": "Arms almost straight, 5 kg.", "noEquipment": {"move": "lateral-raise", "text": "A full 1.5 L water bottle in each hand. Arms almost straight.", "dose": "2x12-20"}},
+  {"move": "lateral-raise", "text": "Arms almost straight, 3 seconds to lower.", "noEquipment": {"move": "lateral-raise", "text": "A full 1.5 L water bottle in each hand. Arms almost straight, 3 seconds to lower.", "dose": "2x12-20"}},
+  {"move": "lateral-raise", "text": "6-8 kg, or a 2-second hold at the top.", "noEquipment": {"move": "lateral-raise", "text": "A full 1.5 L water bottle in each hand. 2-second hold at the top, 3 seconds to lower.", "dose": "2x12-15"}}
+ ]},
+ "carry": {"name": "Loaded carry", "dose": "3x30s", "note": "Carries also load the grip. If your elbow goes above 3/10, drop a level or skip the carries.", "levels": [
+  {"move": "farmer-carry", "text": "A 5 kg dumbbell in each hand.", "noEquipment": {"move": "farmer-carry", "text": "A full shopping bag or water bottle in each hand."}},
+  {"move": "farmer-carry", "text": "Same 5 kg dumbbells, longer walk.", "dose": "3x45s", "noEquipment": {"move": "farmer-carry", "text": "Same bags, longer walk."}},
+  {"move": "suitcase-carry", "text": "One dumbbell.", "dose": "3x25s", "noEquipment": {"move": "suitcase-carry", "text": "One heavy bag."}},
+  {"move": "suitcase-carry", "text": "Heavier. Only once your elbow pain stays at 2/10 or less.", "dose": "3x35s", "noEquipment": {"move": "suitcase-carry", "text": "A heavier bag."}}
+ ]}
+}

@@ -1,0 +1,197 @@
+[
+ {"key": "mon", "title": "Monday: Lower A (squat day)", "short": "Lower A", "type": "strength", "sections": [
+  {"name": "Walk", "items": [
+   {"move": "walk", "dose": "1x30min", "note": "Brisk pace on the walking pad."}
+  ]},
+  {"name": "Warm-up", "items": [
+   {"move": "cat-cow", "dose": "1x6"},
+   {"move": "glute-bridge", "dose": "1x8"},
+   {"move": "bird-dog", "dose": "1x5"},
+   {"move": "ankle-wall-taps", "dose": "1x8"}
+  ]},
+  {"name": "Strength", "rest": 45, "items": [
+   {"alternate": [
+     {"exercise": "squat"},
+     {"exercise": "split-squat"}
+   ]},
+   {"alternate": [
+     {"exercise": "bridge"},
+     {"exercise": "inner-thigh"}
+   ]},
+   {"exercise": "dead-bug"},
+   {"move": "calf-raise", "dose": "2x15-20"}
+  ]},
+  {"name": "Cool-down", "items": [
+   {"move": "butterfly", "dose": "2x30s"},
+   {"move": "knees-to-chest", "dose": "2x30s"}
+  ]}
+ ]},
+ {"key": "tue", "title": "Tuesday: Upper A (push and row)", "short": "Upper A", "type": "strength", "sections": [
+  {"name": "Walk", "items": [
+   {"move": "walk", "dose": "1x30min", "note": "Brisk pace on the walking pad."}
+  ]},
+  {"name": "Warm-up", "items": [
+   {"move": "arm-circles", "dose": "1x10"},
+   {"move": "cat-cow", "dose": "1x6"},
+   {"move": "wall-push-up", "dose": "1x8"},
+   {"move": "band-pull-apart", "dose": "1x10", "noEquipment": {"move": "shoulder-blade-squeeze"}},
+   {"move": "wrist-flexor-stretch", "dose": "1x30s"}
+  ]},
+  {"name": "Strength", "rest": 45, "items": [
+   {"alternate": [
+     {"exercise": "push-up"},
+     {"exercise": "row"}
+   ]},
+   {"alternate": [
+     {"exercise": "floor-press"},
+     {"exercise": "rear-shoulder"}
+   ]},
+   {"exercise": "pullover"},
+   {"exercise": "elbow", "levelDoses": {"1": "3x40s"}},
+   {"move": "forearm-rotation", "dose": "2x10", "noEquipment": {"move": "forearm-rotation", "text": "Hold a hammer, or a full bottle by one end."}, "onlyAt": {"exercise": "elbow", "level": 4}}
+  ]},
+  {"name": "Cool-down", "items": [
+   {"move": "childs-pose", "dose": "2x30s"},
+   {"move": "knees-to-chest", "dose": "2x30s"}
+  ]}
+ ]},
+ {"key": "wed", "title": "Wednesday: Recovery and mobility", "short": "Recovery", "type": "recovery", "sections": [
+  {"name": "Walk", "items": [
+   {"move": "walk", "dose": "1x30min", "note": "Easy pace, slower than on lifting days. If swimming feels good, you can swim instead."}
+  ]},
+  {"name": "Pelvic floor relaxation", "items": [
+   {"move": "knees-to-chest", "dose": "3x30s"},
+   {"move": "butterfly", "dose": "2x45s"},
+   {"move": "happy-baby", "dose": "2x30s"}
+  ]},
+  {"name": "Mobility", "items": [
+   {"move": "cat-cow", "dose": "1x8"},
+   {"move": "childs-pose", "dose": "2x30s"},
+   {"move": "hip-flexor-stretch", "dose": "2x30s"},
+   {"move": "figure-4", "dose": "2x30s"},
+   {"move": "hamstring-stretch", "dose": "2x30s"},
+   {"move": "outer-leg-stretch", "dose": "2x30s"},
+   {"move": "knee-rocks", "dose": "1x5"},
+   {"move": "open-book", "dose": "1x5"},
+   {"move": "prone-press-up", "dose": "1x8-10"}
+  ]},
+  {"name": "Elbow", "items": [
+   {"move": "wrist-flexor-stretch", "dose": "3x30s"},
+   {"move": "wrist-hold", "dose": "5x30s", "note": "Light weight only today.", "noEquipment": {"move": "wrist-hold", "text": "Use a full 1.5 L water bottle."}}
+  ]}
+ ]},
+ {"key": "thu", "title": "Thursday: Lower B (hinge day)", "short": "Lower B", "type": "strength", "sections": [
+  {"name": "Walk", "items": [
+   {"move": "walk", "dose": "1x30min", "note": "Brisk pace on the walking pad."}
+  ]},
+  {"name": "Warm-up", "items": [
+   {"move": "cat-cow", "dose": "1x6"},
+   {"move": "glute-bridge", "dose": "1x8"},
+   {"move": "hip-hinge", "dose": "1x8"},
+   {"move": "bird-dog", "dose": "1x5"}
+  ]},
+  {"name": "Strength", "rest": 45, "items": [
+   {"alternate": [
+     {"exercise": "deadlift"},
+     {"exercise": "step-up"}
+   ]},
+   {"alternate": [
+     {"exercise": "side-plank"},
+     {"exercise": "bird-dog"}
+   ]},
+   {"alternate": [
+     {"exercise": "side-glute"},
+     {"exercise": "hamstring-curl"}
+   ]},
+   {"move": "calf-raise", "dose": "2x15-20"}
+  ]},
+  {"name": "Cool-down", "items": [
+   {"move": "hamstring-stretch", "dose": "1x30s"},
+   {"move": "butterfly", "dose": "2x30s"}
+  ]}
+ ]},
+ {"key": "fri", "title": "Friday: Upper B (press, row, arms)", "short": "Upper B", "type": "strength", "sections": [
+  {"name": "Walk", "items": [
+   {"move": "walk", "dose": "1x30min", "note": "Brisk pace on the walking pad."}
+  ]},
+  {"name": "Warm-up", "items": [
+   {"move": "arm-circles", "dose": "1x10"},
+   {"move": "cat-cow", "dose": "1x6"},
+   {"move": "wall-push-up", "dose": "1x8"},
+   {"move": "band-pull-apart", "dose": "1x10", "noEquipment": {"move": "shoulder-blade-squeeze"}},
+   {"move": "wrist-flexor-stretch", "dose": "1x30s"}
+  ]},
+  {"name": "Strength", "rest": 45, "items": [
+   {"alternate": [
+     {"exercise": "overhead-press"},
+     {"move": "one-arm-row", "dose": "2x6-10", "note": "Use the heaviest weight you can do for 6-10 clean reps. If you only have 5 kg, take 3 seconds to lower and add a 2-second squeeze at the top.", "noEquipment": {"move": "table-row", "text": "As many clean reps as you can, up to 10."}}
+   ]},
+   {"alternate": [
+     {"exercise": "anti-twist"},
+     {"exercise": "biceps"},
+     {"exercise": "triceps"}
+   ]},
+   {"alternate": [
+     {"exercise": "pullover"},
+     {"exercise": "lateral-raise"}
+   ]},
+   {"exercise": "elbow"},
+   {"move": "forearm-rotation", "dose": "2x10", "noEquipment": {"move": "forearm-rotation", "text": "Hold a hammer, or a full bottle by one end."}, "onlyAt": {"exercise": "elbow", "level": 4}}
+  ]},
+  {"name": "Cool-down", "items": [
+   {"move": "doorway-chest-stretch", "dose": "1x30s"},
+   {"move": "childs-pose", "dose": "2x30s"}
+  ]}
+ ]},
+ {"key": "sat", "title": "Saturday: Full body + carries", "short": "Full body", "type": "strength", "sections": [
+  {"name": "Walk", "items": [
+   {"move": "walk", "dose": "1x30min", "note": "Brisk pace on the walking pad. You can swim instead if that feels good."}
+  ]},
+  {"name": "Warm-up", "items": [
+   {"move": "cat-cow", "dose": "1x6"},
+   {"move": "glute-bridge", "dose": "1x8"},
+   {"move": "ankle-wall-taps", "dose": "1x8"},
+   {"move": "wall-push-up", "dose": "1x8"},
+   {"move": "bird-dog", "dose": "1x5"}
+  ]},
+  {"name": "Strength", "rest": 45, "items": [
+   {"alternate": [
+     {"exercise": "squat"},
+     {"exercise": "push-up"}
+   ]},
+   {"alternate": [
+     {"exercise": "deadlift"},
+     {"exercise": "row"}
+   ]},
+   {"exercise": "carry"},
+   {"move": "calf-raise", "dose": "2x15-20", "note": "Later, hold a dumbbell or do one leg at a time."}
+  ]},
+  {"name": "Cool-down", "items": [
+   {"move": "hip-flexor-stretch", "dose": "1x30s"},
+   {"move": "butterfly", "dose": "2x30s"}
+  ]}
+ ]},
+ {"key": "sun", "title": "Sunday: Recovery and weekly check", "short": "Recovery", "type": "recovery", "sections": [
+  {"name": "Walk", "items": [
+   {"move": "walk", "dose": "1x30min", "note": "Easy pace, or a relaxed swim."}
+  ]},
+  {"name": "Pelvic floor relaxation", "items": [
+   {"move": "knees-to-chest", "dose": "3x30s"},
+   {"move": "butterfly", "dose": "2x45s"},
+   {"move": "childs-pose", "dose": "2x30s"}
+  ]},
+  {"name": "Mobility", "items": [
+   {"move": "cat-cow", "dose": "1x8"},
+   {"move": "hip-flexor-stretch", "dose": "2x30s"},
+   {"move": "figure-4", "dose": "2x30s"},
+   {"move": "hamstring-stretch", "dose": "2x30s"},
+   {"move": "outer-leg-stretch", "dose": "2x30s"},
+   {"move": "open-book", "dose": "1x5"},
+   {"move": "wrist-flexor-stretch", "dose": "2x30s"},
+   {"move": "prone-press-up", "dose": "1x8-10"}
+  ]},
+  {"name": "Weekly check", "items": [
+   {"title": "Weekly check", "note": "Think back over this week.", "bullets": ["Did I hit the top of the rep range on every set of an exercise? Move that exercise up one weight step or level next week.", "Did anything raise my testicle symptoms? Drop it for 1-2 weeks, then retry at Level 1.", "Was my back or elbow worse the next morning after a session? Go back to the previous level for that exercise."]}
+  ]}
+ ]}
+]
