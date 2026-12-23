@@ -904,55 +904,6 @@
      }
     },
     {
-     "id": "tue-1-5",
-     "section": "Warm-up: 4 min",
-     "title": "Elbow isometric hold",
-     "detail": "Wrist level, palm up, forearm on your thigh, light weight. Hold still.",
-     "videos": [
-      {
-       "label": "Isometric hold",
-       "url": "https://www.youtube.com/watch?v=jSX3SJwFv20"
-      }
-     ],
-     "dose": {
-      "sets": 2,
-      "n": "30",
-      "unit": "s",
-      "parts": [
-       {
-        "label": "Left arm"
-       },
-       {
-        "label": "Right arm"
-       }
-      ],
-      "tip": "Finish the first side, then do the other. Both together are 1 set."
-     },
-     "noeq": {
-      "text": "Use a full 1.5 L water bottle instead of the dumbbell. Same movement.",
-      "videos": [
-       {
-        "label": "Isometric hold",
-        "url": "https://www.youtube.com/watch?v=jSX3SJwFv20"
-       }
-      ],
-      "dose": {
-       "sets": 2,
-       "n": "30",
-       "unit": "s",
-       "parts": [
-        {
-         "label": "Left arm"
-        },
-        {
-         "label": "Right arm"
-        }
-       ],
-       "tip": "Finish the first side, then do the other. Both together are 1 set."
-      }
-     }
-    },
-    {
      "id": "tue-a1",
      "section": "Strength: 23 min",
      "code": "A1",
@@ -1605,7 +1556,7 @@
         }
        ],
        "dose": {
-        "sets": 5,
+        "sets": 3,
         "n": "40",
         "unit": "s",
         "parts": [
@@ -1627,7 +1578,7 @@
          }
         ],
         "dose": {
-         "sets": 5,
+         "sets": 3,
          "n": "40",
          "unit": "s",
          "parts": [
@@ -1848,7 +1799,7 @@
         }
        ],
        "dose": {
-        "sets": 2,
+        "sets": 1,
         "n": "10",
         "unit": "reps",
         "parts": [
@@ -1859,7 +1810,7 @@
           "label": "Right arm"
          }
         ],
-        "tip": "Finish the first side, then do the other. Both together are 1 set."
+        "tip": "Finish the first side, then do the other."
        },
        "noeq": {
         "text": "Hold a hammer, or a full bottle by one end.",
@@ -1870,7 +1821,7 @@
          }
         ],
         "dose": {
-         "sets": 2,
+         "sets": 1,
          "n": "10",
          "unit": "reps",
          "parts": [
@@ -1881,7 +1832,7 @@
            "label": "Right arm"
           }
          ],
-         "tip": "Finish the first side, then do the other. Both together are 1 set."
+         "tip": "Finish the first side, then do the other."
         }
        }
       },
@@ -1894,7 +1845,7 @@
         }
        ],
        "dose": {
-        "sets": 2,
+        "sets": 1,
         "n": "10",
         "unit": "reps",
         "parts": [
@@ -1905,7 +1856,7 @@
           "label": "Right arm"
          }
         ],
-        "tip": "Finish the first side, then do the other. Both together are 1 set."
+        "tip": "Finish the first side, then do the other."
        },
        "noeq": {
         "text": "Hold a hammer, or a full bottle by one end.",
@@ -1916,7 +1867,7 @@
          }
         ],
         "dose": {
-         "sets": 2,
+         "sets": 1,
          "n": "10",
          "unit": "reps",
          "parts": [
@@ -1927,7 +1878,7 @@
            "label": "Right arm"
           }
          ],
-         "tip": "Finish the first side, then do the other. Both together are 1 set."
+         "tip": "Finish the first side, then do the other."
         }
        }
       },
@@ -1940,7 +1891,7 @@
         }
        ],
        "dose": {
-        "sets": 2,
+        "sets": 1,
         "n": "10",
         "unit": "reps",
         "parts": [
@@ -1951,7 +1902,7 @@
           "label": "Right arm"
          }
         ],
-        "tip": "Finish the first side, then do the other. Both together are 1 set."
+        "tip": "Finish the first side, then do the other."
        },
        "noeq": {
         "text": "Hold a hammer, or a full bottle by one end.",
@@ -1962,7 +1913,7 @@
          }
         ],
         "dose": {
-         "sets": 2,
+         "sets": 1,
          "n": "10",
          "unit": "reps",
          "parts": [
@@ -1973,7 +1924,7 @@
            "label": "Right arm"
           }
          ],
-         "tip": "Finish the first side, then do the other. Both together are 1 set."
+         "tip": "Finish the first side, then do the other."
         }
        }
       }
@@ -4705,8 +4656,8 @@
         "text": "Hold a hammer, or a full bottle by one end.",
         "videos": [
          {
-          "label": "Slow lowering wrist curl",
-          "url": "https://www.youtube.com/watch?v=cGThxYunuFI"
+          "label": "Forearm rotations",
+          "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
          }
         ],
         "dose": {
@@ -4751,8 +4702,8 @@
         "text": "Hold a hammer, or a full bottle by one end.",
         "videos": [
          {
-          "label": "Wrist curl",
-          "url": "https://www.youtube.com/watch?v=Q7dTbE4kRUY"
+          "label": "Forearm rotations",
+          "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
          }
         ],
         "dose": {
@@ -4797,8 +4748,8 @@
         "text": "Hold a hammer, or a full bottle by one end.",
         "videos": [
          {
-          "label": "Wrist curl",
-          "url": "https://www.youtube.com/watch?v=Q7dTbE4kRUY"
+          "label": "Forearm rotations",
+          "url": "https://www.youtube.com/watch?v=TwRnf0T0Be8"
          }
         ],
         "dose": {
