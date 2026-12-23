@@ -1,6 +1,6 @@
 /* The workout page: one straight list, one card per set. All the rules live in lib.js. */
-import { migrateState, steps as makeSteps, shown, levelOf, sidesText, isTimed, phases, phaseAt } from './lib.js?v=my0aj6pc';
-import { $, esc, ICON, store, keep, loadData, videoBox, playVideo } from './ui.js?v=my0aj6pc';
+import { migrateState, steps as makeSteps, shown, levelOf, sidesText, isTimed, phases, phaseAt } from './lib.js?v=my0as9rd';
+import { $, esc, ICON, store, keep, loadData, videoBox, playVideo } from './ui.js?v=my0as9rd';
 
 const KEY = 'workout.v3';   // which day and card you are on, and the level per exercise
 const S = migrateState(store(KEY, {}));

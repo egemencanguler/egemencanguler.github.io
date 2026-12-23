@@ -1,7 +1,7 @@
 /* The moves page: every move and its video, from the same library the workout uses.
    Edits are saved on this phone and show up everywhere the move is used. */
-import { ytId, slug, cleanMove, pruneEdits, mergeMoves, usage } from './lib.js?v=my0aj6pc';
-import { $, esc, ICON, loadData, saveEdits, videoBox, playVideo } from './ui.js?v=my0aj6pc';
+import { ytId, slug, cleanMove, pruneEdits, mergeMoves, usage } from './lib.js?v=my0as9rd';
+import { $, esc, ICON, loadData, saveEdits, videoBox, playVideo } from './ui.js?v=my0as9rd';
 
 let D, USED, filter = '', only = 'all', editing = null;   // editing: a move id, or '+' for a new one
 const DAY = { mon: 'Mon', tue: 'Tue', wed: 'Wed', thu: 'Thu', fri: 'Fri', sat: 'Sat', sun: 'Sun' };

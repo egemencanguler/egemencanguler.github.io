@@ -33,7 +33,7 @@
   {"name": "Warm-up", "items": [
    {"move": "arm-circles", "dose": "1x10"},
    {"move": "cat-cow", "dose": "1x6"},
-   {"move": "wall-push-up", "dose": "1x8"},
+   {"move": "open-book", "dose": "1x5"},
    {"move": "band-pull-apart", "dose": "1x10", "noEquipment": {"move": "shoulder-blade-squeeze"}},
    {"move": "wrist-flexor-stretch", "dose": "1x30s"}
   ]},
@@ -87,7 +87,7 @@
   {"name": "Warm-up", "items": [
    {"move": "cat-cow", "dose": "1x6"},
    {"move": "glute-bridge", "dose": "1x8"},
-   {"move": "hip-hinge", "dose": "1x8"},
+   {"move": "hip-flexor-stretch", "dose": "1x30s"},
    {"move": "bird-dog", "dose": "1x5"}
   ]},
   {"name": "Strength", "rest": 45, "items": [
@@ -151,7 +151,7 @@
    {"move": "cat-cow", "dose": "1x6"},
    {"move": "glute-bridge", "dose": "1x8"},
    {"move": "ankle-wall-taps", "dose": "1x8"},
-   {"move": "wall-push-up", "dose": "1x8"},
+   {"move": "open-book", "dose": "1x5"},
    {"move": "bird-dog", "dose": "1x5"}
   ]},
   {"name": "Strength", "rest": 45, "items": [
